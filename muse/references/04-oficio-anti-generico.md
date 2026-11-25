@@ -66,7 +66,7 @@ depoimento sem nome/foto; contador regressivo falso; "+10.000 alunos" sem fonte.
 - Assinatura manuscrita ou "— Rafael" no fim de uma carta.
 - Um "P.S." no fim da página de vendas (é a 2ª parte mais lida).
 - Data de atualização ("Página revisada em nov/2026").
-- Números quebrados e reais ("160+ orçamentos", "US$ 2.360") — números redondos parecem inventados.
+- Números quebrados e reais ("125 avaliações", "US$ 2.360") — números redondos parecem inventados.
 - Erro admitido ("eu errei isso por 5 anos").
 - Nome dos módulos com verbo de obra ("Medir", "Orçar", "Fechar", "Entregar").
 - Ordem visual de uma planta/projeto: numeração 01, 02, 03 com régua.

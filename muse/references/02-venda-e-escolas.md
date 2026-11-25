@@ -64,7 +64,7 @@ de ninguém; roube o princípio.
 | 1 | áudio 40s | "O custo nº 4 é o que mais some do preço. Você conta seu tempo de visita?" |
 | 2 | foto/print | A conta de uma obra (do e-book) com uma linha destacada |
 | 3 | vídeo 60s | Bastidor de estimate na obra |
-| 4 | texto | Convite: curso US$ 97 + link + o que vem incluso |
+| 4 | texto | Convite: curso US$ 97 + **link do checkout** + o que vem incluso (a compra acontece no checkout, nunca no chat — regra D4) |
 | 5 | texto | Resposta à objeção mais comum (tempo/inglês/dinheiro) |
 | 7 | texto | Último lembrete do lote + "se não for agora, sem problema, segue o conteúdo" |
 

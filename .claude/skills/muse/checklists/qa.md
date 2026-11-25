@@ -9,6 +9,9 @@
 ## Verdade
 - [ ] Todo número é real e tem fonte (ver 10-voz-e-fatos). Nenhum depoimento inventado.
 - [ ] Nenhuma promessa de ganho. Aviso de resultados no rodapé.
+- [ ] Nenhum fato SOB CONFIRMAÇÃO na página (hoje: "160+ orçamentos").
+- [ ] Promessa de conteúdo cabe na cota do plano (nada de "por semana").
+- [ ] Botão de compra leva ao checkout com termos visíveis — nunca ao WhatsApp (D4).
 - [ ] Pendências marcadas `[PENDENTE: …]` e listadas na entrega.
 
 ## Ofício

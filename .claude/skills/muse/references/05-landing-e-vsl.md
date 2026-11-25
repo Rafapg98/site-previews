@@ -43,7 +43,8 @@ planilha. Poster do vídeo = rosto + frase curta em amarelo (não print aleatór
 - CTA repetido a cada ~2 rolagens, **mesmo texto e mesmo destino**.
 - Botão com resultado, não ação genérica: "Quero aprender a cobrar certo — US$ 97" > "Comprar".
 - Barra fixa no mobile com CTA depois que o vídeo sai da tela.
-- Checkout em 1 passo (Stripe/Hotmart/Kiwify) com o nome do produto e a garantia repetidos.
+- Checkout em 1 passo (Stripe) com o nome do produto, a garantia e **os termos da assinatura visíveis** (regra D4).
+  Sem link de checkout: botão desabilitado. Nunca usar WhatsApp como fallback de compra.
 - Página de obrigado: próximo passo claro (acessar plataforma + entrar no grupo + 1º exercício).
 - Velocidade: vídeo com `preload="none"` + poster leve; fontes com `display=swap`; imagens com
   `loading="lazy"` e dimensões declaradas.

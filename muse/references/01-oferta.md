@@ -59,8 +59,8 @@ Cada degrau resolve o problema que o degrau anterior **revela**.
 |---|---|---|---|
 | E-books grátis | 0 | "Por onde começo?" | "Quero o método completo" |
 | Curso Da Diária ao Subcontractor | US$ 97 | Mapa da operação + custo antes do preço | "Agora preciso de cliente final" |
-| Plataforma Starter | US$ 9,90/mês | Continuidade, aulas novas, comunidade | "Quero o kit pronto" |
-| Kit Empresa Completa | (definir) | Contrato, proposta, planilhas, scripts, Google Business pronto | "Quero alguém olhando o meu caso" |
+| Plataforma Starter / Growth | US$ 9,90 / US$ 24,90 por mês (1 / 2 dicas por mês) | Continuidade, dicas novas dentro da cota, comunidade | "Quero o kit pronto" |
+| Kit Empresa Completa (+3 meses de Growth via cupom 100%) | (definir) | Contrato, proposta, planilhas, scripts, Google Business pronto | "Quero alguém olhando o meu caso" |
 | Mentoria em grupo (coorte) | (definir) | Acompanhamento + pares | "Quero escalar" |
 | Mentoria 1:1 | high ticket | Diagnóstico e plano da empresa dele | — |
 

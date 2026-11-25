@@ -17,13 +17,17 @@ o cliente e o Rafael pelo nome — nunca por um gerador de templates.
 - **Contractors Growth Club** (contractorsgrowth.online) — plataforma onde ele documenta o método
   para brasileiros da construção nos EUA.
 - **Números reais e verificáveis (só usar estes, nunca inventar):** 5,0★ no Google · 125 avaliações ·
-  +US$ 1M em obras vendidas em 2026 · 160+ orçamentos fechados em 2026.
+  +US$ 1M em obras vendidas em 2026.
+- **SOB CONFIRMAÇÃO — não usar em nenhuma página:** "160+ orçamentos fechados em 2026" (aguarda o Rafael validar).
 - **WhatsApp:** +1 (813) 970-3974 → `https://wa.me/18139703974`
 - **Identidade:** preto `#0A0A0A` + amarelo canteiro `#FFD400`, tipografia condensada/caixa-alta
   de sinalização de obra, legenda amarela no vídeo. Tom: direto, de obra, primeira pessoa, sem guru.
 - **Escada atual:** e-books grátis (*De Sub a Contractor*, *Obra com Lucro — Os 7 Custos*) →
   curso *Da Diária ao Subcontractor* (US$ 97, inclui 1 mês do plano Starter US$ 9,90) →
   próximos cursos → Kit Empresa Completa → Mentoria 1:1.
+- **Planos da plataforma:** Starter US$ 9,90/mês (abre 1 dica/mês) · Growth US$ 24,90/mês (abre 2 dicas/mês).
+  Kit/Mentoria incluem 3 meses de Growth via **cupom 100% off (duration: repeating, 3 meses)** — nunca trial.
+  Detalhes e decisões: `references/10-voz-e-fatos.md` e `/ENTREGA.md`.
 
 Detalhes de voz, frases dele e regras de compliance: `references/10-voz-e-fatos.md`.
 
@@ -68,6 +72,12 @@ Detalhes de voz, frases dele e regras de compliance: `references/10-voz-e-fatos.
   CPA / advogado / building department".
 - **Imigração:** não oriente trabalho sem autorização; não use "fique rico nos EUA".
 - **Um CTA por intenção.** Comprar = checkout. Ainda não = isca + WhatsApp. Nunca 4 botões diferentes.
+- **Regra D4 — assinatura nasce no checkout**, com termos visíveis antes do pagamento. Nunca vender,
+  cobrar ou "reservar vaga" pelo WhatsApp. Sem link do Stripe = botão de compra desabilitado.
+- **Promessa cabe na cota.** Nunca prometer frequência de conteúdo acima do que o plano entrega
+  (ex.: "uma dica nova por semana" é proibido: Starter abre 1/mês, Growth 2/mês). Não mexer nas cotas nem nos preços.
+- **Landing oficial = `/landing-plataforma.html`.** Rascunhos da Muse ficam em `/rascunhos/` com `noindex`
+  e só entram na oficial por mesclagem aprovada.
 - **Mobile primeiro.** 80%+ do público abre pelo link no Instagram/WhatsApp, no celular, no canteiro.
 - **Português do Brasil falado**, termos da obra em inglês como eles usam: *estimate, GC, sub, permit,
   change order, walkthrough, punch list, overhead, markup*.

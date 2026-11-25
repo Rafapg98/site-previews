@@ -21,6 +21,10 @@ const FRASES_PROIBIDAS = [
     "one-stop shop", "look no further", "we pride ourselves", "second to none",
     "your dream home awaits", "lorem ipsum",
 ];
+// Fatos que o Rafael ainda não validou — aparecer na página é ERRO.
+const FATOS_SOB_CONFIRMACAO = [/160\+?\s*orçamentos/i];
+// Promessas acima da cota (Starter 1 dica/mês, Growth 2) — ERRO.
+const PROMESSA_ACIMA_DA_COTA = /(dicas?|aulas?|conteúdos?)\s+(nov[ao]s?\s+)?(toda|por|a cada)\s+semana|(uma|1)\s+(dica|aula)\s+nova\s+(toda|por)\s+semana/i;
 const EMOJI = /[\u{1F300}-\u{1FAFF}\u{1F000}-\u{1F2FF}\u{2700}-\u{2712}\u{2714}-\u{2714}\u{2716}-\u{27BF}]/gu; // ★ ✓ ✕ são tipografia, não emoji
 const COLETA = () => {
   const r = {};
@@ -120,6 +124,10 @@ const COLETA = () => {
   const texto = c.texto.toLowerCase();
   const achadas = FRASES_PROIBIDAS.filter(f => texto.includes(f));
   if (achadas.length) erros.push('Frases genéricas proibidas: ' + achadas.join(', ')); else ok.push('Nenhuma frase da lista proibida.');
+  for (const re of FATOS_SOB_CONFIRMACAO) if (re.test(c.texto)) erros.push(`Fato SOB CONFIRMAÇÃO na página (${re}). Remover até o Rafael validar.`);
+  if (PROMESSA_ACIMA_DA_COTA.test(c.texto)) erros.push('Promessa de frequência acima da cota (Starter 1 dica/mês, Growth 2). Troque por promessa sustentável.');
+  const vendeWhats = dk.ctas.filter(x => /wa\.me|whatsapp/i.test(x.h) && /vaga|compr|assin|garant|checkout/i.test(x.t));
+  if (vendeWhats.length) erros.push('Botão de compra apontando para WhatsApp (regra D4: a assinatura nasce no checkout): ' + vendeWhats.map(x => x.t).join(', '));
   const emojis = c.texto.match(EMOJI) || [];
   if (emojis.length > 3) avisos.push(`${emojis.length} emojis no texto — parece post, não marca.`);
   const fams = [...new Set(dk.familias.filter(Boolean))];

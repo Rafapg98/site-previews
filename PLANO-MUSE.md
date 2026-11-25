@@ -11,7 +11,7 @@ Li as páginas de quem vende curso/mentoria pro brasileiro da construção nos E
 | Jornada USA (Marcelo Rocha) | "Contractor" + flipping | não mostra | nenhuma | Texto vago, público misturado |
 | Lincoln Chaves | Handyman Freedom, mentoria 28 dias | não mostra | nenhuma | Sem preço, sem prova |
 
-**Conclusão:** ninguém junta (1) dono de empresa ativa com prova pública (o seu 5,0★/125 no Google), (2) preço e garantia claros e (3) ensino de **preço, lucro e venda**. Os outros ensinam licença, LLC ou "empreender". Esse é o seu lugar: *"o único que abre a conta da própria empresa"*. Licença/LLC viram parceria, não concorrência.
+**Conclusão:** ninguém junta (1) dono de empresa ativa com prova pública (o seu 5,0★ com 125 avaliações no Google), (2) preço e garantia claros e (3) ensino de **preço, lucro e venda**. Os outros ensinam licença, LLC ou "empreender". Esse é o seu lugar: *"o único que abre a conta da própria empresa"*. Licença/LLC viram parceria, não concorrência.
 
 Das grandes referências, o que eu trouxe pra dentro da Muse:
 - **Hormozi** — Equação de Valor, oferta empilhada onde cada bônus mata uma objeção, garantia, nome do produto, escada de valor, Core Four de leads.
@@ -20,8 +20,10 @@ Das grandes referências, o que eu trouxe pra dentro da Muse:
 - **Érico Rocha** — lançamento com 3 conteúdos gratuitos + carrinho com prazo (pra primeira turma de mentoria em grupo).
 - **G4** — formulário de aplicação que qualifica e aumenta o valor percebido do topo.
 
-## 2. O que mudou na landing page (`landing-plataforma.html`)
-Mesma oferta, mesmos números reais — nada inventado. Mudou a forma de contar:
+## 2. Rascunho da landing (`rascunhos/landing-reescrita-muse.html`)
+> **Não é a landing oficial** (decisão do Rafael, 25/nov). A oficial continua em `landing-plataforma.html`; a Muse vai mesclar o que for aprovado. Ver `ENTREGA.md`.
+
+Mesma oferta, mesmos números confirmados — nada inventado. Mudou a forma de contar:
 - **Headline em cena**, não em conceito: "Você termina a obra, paga o material, paga o ajudante — e não sabe se sobrou."
 - **Dor em 3 cenas com hora e lugar** (06h40 na caminhonete · 22h15 na mesa da cozinha · Dia 30 no extrato), no lugar de cards genéricos.
 - **Faixa amarela com uma frase só** — pausa de ritmo.
@@ -35,7 +37,7 @@ Mesma oferta, mesmos números reais — nada inventado. Mudou a forma de contar:
 - **Fecho em carta + P.S.** com um teste que o leitor pode fazer na hora.
 - Barra fixa de compra no celular, fontes de sinalização de obra (Barlow Condensed + Inter), fita zebrada fina como assinatura.
 - Rastreamento pronto: eventos `begin_checkout`, `generate_lead`, `video_progress` já vão pro dataLayer — falta só colar o GTM.
-- Enquanto não houver link do Stripe, o botão de compra abre seu WhatsApp com mensagem pronta (não perde venda).
+- Botão de compra **desabilitado** até existir o checkout do Stripe (regra D4: a assinatura nasce no checkout, com termos visíveis — nunca pelo WhatsApp).
 
 ## 3. PENDENTE — decisões suas (Ctrl+F "[PENDENTE" no HTML)
 1. **Link de checkout** (Stripe) → colar em `CHECKOUT_URL` no fim do arquivo.
@@ -86,10 +88,10 @@ Conteúdo:
 - **Código** (`muse/scripts/`):
   - `gerar_site.js` — transforma um briefing em site de contractor com identidade própria por ofício (piso, azulejo, pintura, elétrica, cozinha, estrutura) e cor do cliente; lista o que falta.
   - `auditar_site.js` — abre a página no navegador, tira prints celular/desktop e reprova o que é genérico, quebrado ou lento.
-  - Testado: a landing nova passou sem erros; o site de exemplo (`muse/templates/exemplo-site.html`) também.
+  - Testado: a landing oficial e o rascunho passaram sem erros; o site de exemplo (`muse/templates/exemplo-site.html`) também.
 
 ## 7. Próximos 7 dias (ordem sugerida)
-1. Colar link do Stripe + decidir garantia → subir a landing.
+1. Criar o checkout no Stripe (termos visíveis) + decidir garantia → Muse mescla o rascunho na landing oficial.
 2. GTM + Pixel + Termos/Privacidade.
 3. Gravar o mini curso (5 aulas, 1 tarde).
 4. Montar a plataforma no Skool/Circle com a arquitetura acima.

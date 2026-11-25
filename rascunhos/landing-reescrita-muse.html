@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<!-- RASCUNHO DA MUSE — NÃO É A LANDING OFICIAL. A oficial é /landing-plataforma.html; este texto será mesclado a ela pela Muse.
+     Regra D4: a assinatura nasce no checkout com termos visíveis. Nada é vendido pelo WhatsApp. Checkout desabilitado até o Stripe. -->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Da Diária ao Subcontractor — Rafael Porfírio · Contractors Growth Club</title>
+<meta name="description" content="O curso do Rafael Porfírio (RP Renovations, Tampa) pra você colocar o custo antes do preço e saber se a obra dá lucro. Lote de lançamento: US$ 97.">
+<meta property="og:title" content="Da Diária ao Subcontractor — o custo antes do preço">
+<meta property="og:description" content="A conta que eu uso na RP Renovations, em Tampa, pra saber se a obra dá lucro antes de começar. Lote de lançamento: 10 primeiras inscrições por US$ 97.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://contractorsgrowth.online/poster-vsl.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="canonical" href="https://contractorsgrowth.online/">
+<meta name="robots" content="noindex, nofollow">
+<meta name="geo.region" content="US-FL">
+<meta name="geo.placename" content="Tampa">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- [PENDENTE: Google Tag Manager] Colar aqui o snippet do GTM (GA4 + Meta Pixel entram como tags dentro dele).
+     Os eventos já são enviados para window.dataLayer: begin_checkout, click_whatsapp, generate_lead, video_progress. -->
+<!-- [PENDENTE: LINK CHECKOUT] Checkout desabilitado até o Stripe. Quando existir, trocar CHECKOUT_URL no script do fim da página. Nunca usar WhatsApp como checkout (regra D4). -->
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Da Diária ao Subcontractor","description":"Curso que ensina o brasileiro da construção nos EUA a mapear a operação da empresa e a precificar com o custo real antes do preço.","inLanguage":"pt-BR","provider":{"@type":"Organization","name":"Contractors Growth Club","url":"https://contractorsgrowth.online/"},"instructor":{"@type":"Person","name":"Rafael Porfírio","jobTitle":"Fundador da RP Renovations and Services LLC"},"offers":{"@type":"Offer","price":"97","priceCurrency":"USD","category":"Paid","availability":"https://schema.org/LimitedAvailability"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Preciso já ter empresa aberta para fazer o curso?","acceptedAnswer":{"@type":"Answer","text":"Não. O curso foi feito para quem ainda trabalha como ajudante ou subcontratado e quer estruturar a própria operação — e também para quem já tem empresa e quer enxergar o custo real dela."}},
+{"@type":"Question","name":"O curso é em português?","acceptedAnswer":{"@type":"Answer","text":"Sim, todo em português. Os termos da obra aparecem em inglês, do jeito que você já usa no dia a dia: estimate, GC, sub, overhead, markup."}},
+{"@type":"Question","name":"Como recebo o acesso depois de pagar?","acceptedAnswer":{"@type":"Answer","text":"O acesso é imediato dentro da plataforma Contractors Growth Club, logo após a confirmação do pagamento. Sua compra já inclui 1 mês grátis do plano Starter, então você não paga nada a mais para entrar na plataforma."}},
+{"@type":"Question","name":"O pagamento é único ou é mensalidade?","acceptedAnswer":{"@type":"Answer","text":"É pagamento único de US$ 97 neste lote de lançamento. Não é assinatura. O mês de plataforma incluso é cortesia."}},
+{"@type":"Question","name":"Serve para quem ainda é ajudante ou subcontratado?","acceptedAnswer":{"@type":"Answer","text":"Sim — esse é exatamente o ponto de partida do curso: sair da diária, mapear a operação e aprender a precificar como empresa, não como mão de obra."}},
+{"@type":"Question","name":"E depois do curso, qual é o próximo passo?","acceptedAnswer":{"@type":"Answer","text":"Dentro da plataforma existe uma escada completa: os próximos cursos, o Kit Empresa Completa e a Mentoria 1:1 com o Rafael. Você sobe no seu ritmo, sem obrigação de comprar nada além do curso."}}
+]}
+</script>
+<style>
+:root{
+  --amarelo:#FFD400; --amarelo-escuro:#E6BF00;
+  --preto:#0A0A0A; --chumbo:#121212; --chumbo2:#1A1A1A; --linha:#2A2A2A;
+  --texto:#F2F2F0; --suave:#A9A9A4; --apagado:#6E6E6A;
+  --t-titulo:'Barlow Condensed',Impact,'Arial Narrow',sans-serif;
+  --t-corpo:'Inter',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--preto);color:var(--texto);font-family:var(--t-corpo);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{max-width:100%;display:block;height:auto}
+a{color:inherit}
+b,strong{font-weight:600;color:var(--texto)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.estreito{max-width:680px}
+.amarelo{color:var(--amarelo)}
+.marca-texto{background:linear-gradient(transparent 62%,rgba(255,212,0,.32) 62%);padding:0 2px}
+
+/* Tipografia — escala 1.333 */
+h1,h2,h3,.titulo{font-family:var(--t-titulo);font-weight:800;text-transform:uppercase;line-height:.98;letter-spacing:.2px}
+h1{font-size:clamp(40px,8.2vw,76px)}
+h2{font-size:clamp(34px,5.6vw,54px)}
+h3{font-size:24px;line-height:1.05}
+p+p{margin-top:16px}
+.rotulo{font-family:var(--t-titulo);font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;color:var(--amarelo);display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.rotulo::before{content:"";width:28px;height:2px;background:var(--amarelo)}
+.suave{color:var(--suave)}
+
+/* Motivo: cota de planta (igual aos e-books) */
+.cota{display:flex;align-items:center;gap:10px;color:var(--apagado);font-family:var(--t-titulo);font-weight:600;font-size:14px;letter-spacing:1.5px}
+.cota::before,.cota::after{content:"";flex:1;height:1px;background:var(--linha);border-left:1px solid var(--apagado);border-right:1px solid var(--apagado);height:9px;background:linear-gradient(var(--apagado),var(--apagado)) center/100% 1px no-repeat}
+.fita{height:8px;background:repeating-linear-gradient(-45deg,var(--amarelo) 0 14px,var(--preto) 14px 28px)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;background:var(--amarelo);color:#000;font-family:var(--t-titulo);font-weight:800;font-size:22px;letter-spacing:.8px;text-transform:uppercase;padding:14px 30px;text-decoration:none;border:0;cursor:pointer;transition:background .15s ease,transform .15s ease}
+.btn:hover{background:var(--amarelo-escuro);transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-off{opacity:.55;cursor:not-allowed}.btn-off:hover{background:var(--amarelo);transform:none}
+.btn .seta{font-family:var(--t-corpo);font-weight:700}
+.micro{color:var(--suave);font-size:14px;margin-top:12px}
+.micro span+span::before{content:"·";margin:0 8px;color:var(--apagado)}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.assinatura{display:flex;align-items:center;gap:10px;font-family:var(--t-titulo);text-transform:uppercase;letter-spacing:2px;font-size:15px;font-weight:700;white-space:nowrap}
+.assinatura .tag{background:var(--amarelo);color:#000;padding:3px 8px;font-weight:800}
+.topo .btn{min-height:40px;font-size:17px;padding:8px 16px}
+
+/* Hero */
+.hero{padding:48px 0 0}
+.hero .cabeca{max-width:860px}
+.hero .eyebrow{font-family:var(--t-titulo);font-weight:700;text-transform:uppercase;letter-spacing:3px;color:var(--amarelo);font-size:16px;margin-bottom:18px}
+.hero h1{margin-bottom:22px}
+.hero .sub{font-size:clamp(17px,2.2vw,20px);color:var(--suave);max-width:640px}
+.hero .sub b{color:var(--texto)}
+.video{margin-top:34px;position:relative;background:#000;border:1px solid var(--linha)}
+.video video{width:100%;aspect-ratio:16/9;background:#000}
+.video-legenda{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;font-size:13px;color:var(--apagado);border-top:1px solid var(--linha);background:var(--chumbo)}
+.hero .acao{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:26px}
+.hero .acao .micro{margin:0}
+
+/* Faixa de prova */
+.prova-faixa{margin-top:56px;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.prova-faixa .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.prova-faixa .dado{padding:22px 16px;border-left:1px solid var(--linha)}
+.prova-faixa .dado:first-child{border-left:0;padding-left:0}
+.prova-faixa b{display:block;font-family:var(--t-titulo);font-size:38px;font-weight:800;line-height:1;color:var(--amarelo)}
+.prova-faixa span{font-size:13px;color:var(--suave);line-height:1.35;display:block;margin-top:6px}
+
+section{padding:96px 0}
+.compacta{padding:64px 0}
+
+/* Cenas */
+.cenas{margin-top:40px;border-top:1px solid var(--linha)}
+.cena{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--linha)}
+.cena .hora{font-family:var(--t-titulo);font-size:34px;font-weight:800;color:var(--amarelo);line-height:1}
+.cena .hora small{display:block;font-size:13px;letter-spacing:2px;color:var(--apagado);margin-top:6px;font-weight:600}
+.cena h3{margin-bottom:8px}
+.cena p{color:var(--suave)}
+
+/* Frase-ponte */
+.ponte{background:var(--amarelo);color:#000;padding:88px 0}
+.ponte p.titulo{font-size:clamp(38px,7vw,72px);max-width:900px}
+.ponte .assina{margin-top:22px;font-weight:600;font-size:16px}
+
+/* História */
+.historia{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start}
+.linha-tempo{position:sticky;top:96px;border:1px solid var(--linha);background:var(--chumbo);padding:28px 28px 8px}
+.lt-cab{font-family:var(--t-titulo);font-weight:700;letter-spacing:3px;font-size:14px;text-transform:uppercase;color:var(--apagado);margin-bottom:18px}
+.linha-tempo ol{list-style:none;position:relative}
+.linha-tempo ol::before{content:"";position:absolute;left:5px;top:8px;bottom:28px;width:1px;background:var(--linha)}
+.linha-tempo li{position:relative;padding:0 0 22px 30px}
+.linha-tempo li::before{content:"";position:absolute;left:0;top:6px;width:11px;height:11px;border:1px solid var(--apagado);background:var(--chumbo)}
+.linha-tempo li.agora::before{background:var(--amarelo);border-color:var(--amarelo)}
+.linha-tempo b{display:block;font-family:var(--t-titulo);font-size:21px;font-weight:700;text-transform:uppercase;line-height:1.1}
+.linha-tempo li.agora b{color:var(--amarelo)}
+.linha-tempo span{font-size:14px;color:var(--suave)}
+.historia figcaption,.legenda{font-size:13px;color:var(--apagado);margin-top:10px;letter-spacing:.3px}
+.historia .texto p{color:var(--suave)}
+.historia .texto p b{color:var(--texto)}
+.citacao{margin:30px 0;padding-left:20px;border-left:3px solid var(--amarelo);font-family:var(--t-titulo);font-size:30px;font-weight:700;text-transform:uppercase;line-height:1.05;color:var(--texto)}
+
+/* Método */
+.metodo-topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px}
+.metodo-topo p{max-width:420px;color:var(--suave)}
+.modulos{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha)}
+.modulo{background:var(--preto);padding:34px 30px 30px;position:relative}
+.modulo .n{font-family:var(--t-titulo);font-size:64px;font-weight:800;line-height:.8;color:transparent;-webkit-text-stroke:1px var(--apagado);margin-bottom:20px}
+.modulo .verbo{font-family:var(--t-titulo);font-weight:700;color:var(--amarelo);letter-spacing:3px;font-size:14px;text-transform:uppercase}
+.modulo h3{margin:6px 0 12px}
+.modulo p{color:var(--suave);font-size:16px}
+.modulo .sai{margin-top:18px;padding-top:14px;border-top:1px dashed var(--linha);font-size:14px;color:var(--texto)}
+.modulo .sai::before{content:"VOCÊ SAI COM → ";font-family:var(--t-titulo);letter-spacing:1.5px;color:var(--amarelo);font-weight:700}
+
+/* Na conta */
+.faixa-conta{background:var(--chumbo);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.na-conta{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.ficha{background:#F4F1E8;color:#151515;padding:30px 28px;font-family:var(--t-corpo);position:relative;box-shadow:12px 12px 0 var(--amarelo)}
+.ficha .cab{display:flex;justify-content:space-between;font-family:var(--t-titulo);font-weight:700;letter-spacing:2px;font-size:14px;text-transform:uppercase;border-bottom:2px solid #151515;padding-bottom:10px;margin-bottom:6px}
+.linha-conta{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #D8D3C4;font-size:16px;font-variant-numeric:tabular-nums}
+.linha-conta.total{border-bottom:0;border-top:2px solid #151515;margin-top:4px;font-weight:700;font-size:19px}
+.linha-conta em{font-style:normal;color:#6b665a}
+.ficha .nota{font-size:12px;color:#6b665a;margin-top:12px;line-height:1.45}
+
+/* Prova */
+.prova{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+.numeros{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--linha);border-left:1px solid var(--linha)}
+.numero{padding:22px 18px;border-right:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.numero b{display:block;font-family:var(--t-titulo);font-size:42px;font-weight:800;line-height:1;color:var(--amarelo)}
+.numero span{font-size:13px;color:var(--suave);display:block;margin-top:6px}
+
+/* Pra quem */
+.pra-quem{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--linha)}
+.pra-quem>div{padding:34px 30px}
+.pra-quem>div+div{border-left:1px solid var(--linha);background:var(--chumbo)}
+.pra-quem h3{margin-bottom:18px}
+.pra-quem ul{list-style:none}
+.pra-quem li{padding:10px 0 10px 30px;position:relative;color:var(--suave);border-bottom:1px solid var(--linha)}
+.pra-quem li:last-child{border-bottom:0}
+.pra-quem .sim li::before{content:"✓";position:absolute;left:0;color:var(--amarelo);font-weight:700}
+.pra-quem .nao li::before{content:"✕";position:absolute;left:2px;color:var(--apagado)}
+
+/* Oferta */
+.oferta-sec{background:var(--chumbo);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.oferta{max-width:760px;margin:0 auto;background:var(--preto);border:1px solid var(--linha)}
+.oferta .topo-oferta{padding:30px 32px 26px;border-bottom:1px solid var(--linha)}
+.oferta .lote{display:inline-block;background:var(--amarelo);color:#000;font-family:var(--t-titulo);font-weight:800;letter-spacing:2px;font-size:14px;padding:4px 10px;text-transform:uppercase;margin-bottom:16px}
+.pilha{list-style:none}
+.pilha li{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:20px 32px;border-bottom:1px solid var(--linha)}
+.pilha li b{font-size:17px}
+.pilha li span{grid-column:1;color:var(--suave);font-size:15px}
+.pilha li i{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;font-family:var(--t-titulo);font-weight:700;letter-spacing:1.5px;font-size:15px;color:var(--apagado);text-transform:uppercase;text-align:right}
+.oferta .fecho{padding:32px;text-align:center}
+.preco{font-family:var(--t-titulo);font-weight:800;font-size:96px;line-height:.9;color:var(--amarelo)}
+.preco sup{font-size:38px;vertical-align:top;position:relative;top:10px;margin-right:4px}
+.preco-sub{font-size:14px;color:var(--suave);letter-spacing:1px;text-transform:uppercase;margin:10px 0 24px}
+.oferta .btn{width:100%}
+
+/* Captura */
+.captura{display:grid;grid-template-columns:5fr 6fr;gap:48px;align-items:center}
+.capa-ebook{background:#F4F1E8;color:#151515;aspect-ratio:3/4;max-width:300px;padding:26px 24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:12px 12px 0 var(--chumbo2),12px 12px 0 1px var(--linha);transform:rotate(-2deg)}
+.capa-ebook .autor{font-family:var(--t-titulo);letter-spacing:5px;font-size:12px;font-weight:700}
+.capa-ebook .t{font-family:var(--t-titulo);font-weight:800;font-size:46px;line-height:.9;text-transform:uppercase}
+.capa-ebook .s{font-size:13px;line-height:1.4;color:#4a463d}
+.capa-ebook .cotas{display:flex;gap:14px;font-family:var(--t-titulo);font-size:12px;color:#8a8475;letter-spacing:1px}
+form{display:grid;gap:12px;margin-top:24px}
+label{font-size:13px;color:var(--suave);letter-spacing:.3px}
+input{width:100%;background:var(--chumbo);border:1px solid #333;color:var(--texto);padding:15px 16px;font-size:16px;font-family:var(--t-corpo);margin-top:6px}
+input:focus{outline:2px solid var(--amarelo);outline-offset:0;border-color:transparent}
+.btn-secundario{background:transparent;color:var(--texto);border:1px solid var(--texto)}
+.btn-secundario:hover{background:var(--texto);color:#000}
+
+/* FAQ */
+.faq{border-top:1px solid var(--linha)}
+details{border-bottom:1px solid var(--linha)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:600;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-family:var(--t-titulo);font-size:30px;color:var(--amarelo);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--suave);padding:0 40px 22px 0;font-size:16px}
+
+/* Fecho */
+.carta{max-width:680px}
+.carta p{color:var(--suave)}
+.carta .ps{margin-top:30px;padding-top:24px;border-top:1px solid var(--linha)}
+.carta .ps b{color:var(--amarelo)}
+.assina-nome{font-family:var(--t-titulo);font-size:30px;font-weight:700;text-transform:uppercase;margin-top:22px;color:var(--texto)}
+
+footer{border-top:1px solid var(--linha);padding:32px 0;color:var(--apagado);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+/* Barra fixa mobile */
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(10,10,10,.96);border-top:1px solid var(--linha);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s ease}
+.barra-fixa.on{transform:none}
+.barra-fixa .info{font-size:12px;color:var(--suave);line-height:1.3}
+.barra-fixa .info b{display:block;font-family:var(--t-titulo);font-size:20px;color:var(--amarelo)}
+.barra-fixa .btn{flex:1;min-height:48px;font-size:18px;padding:8px 12px}
+
+@media (max-width:860px){
+  section{padding:72px 0}
+  .historia,.na-conta,.prova,.captura{grid-template-columns:1fr;gap:36px}
+  .linha-tempo{position:static}
+  .modulos{grid-template-columns:1fr}
+  .pra-quem{grid-template-columns:1fr}
+  .pra-quem>div+div{border-left:0;border-top:1px solid var(--linha)}
+  .prova-faixa .wrap{grid-template-columns:1fr 1fr}
+  .prova-faixa .dado{border-left:0;padding-left:0;border-bottom:1px solid var(--linha)}
+  .prova-faixa .dado:nth-child(even){border-left:1px solid var(--linha);padding-left:16px}
+  .prova-faixa .dado:last-of-type{grid-column:1/-1;border-left:0;padding-left:0;border-bottom:0}
+  .barra-fixa{display:flex}
+  footer{padding-bottom:110px}
+  .capa-ebook{margin:0 auto}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .topo .btn{display:none}
+  .cena{grid-template-columns:1fr;gap:10px}
+  .hero .eyebrow{letter-spacing:1.5px;font-size:15px}
+  .hero .btn{width:100%}
+  .pilha li{padding:18px 20px}
+  .pilha li i{display:none}
+  .oferta .topo-oferta,.oferta .fecho{padding:24px 20px}
+  .preco{font-size:80px}
+  .modulo{padding:28px 22px}
+  .pra-quem>div{padding:28px 22px}
+  .video-legenda span:last-child{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <div class="assinatura"><span class="tag">Rafael Porfírio</span><span>Contractors Growth</span></div>
+    <a class="btn" href="#oferta">Garantir vaga — US$ 97</a>
+  </div>
+</header>
+<div class="fita" aria-hidden="true"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="cabeca">
+      <div class="eyebrow">Para brasileiros da construção nos EUA</div>
+      <h1>Você termina a obra, paga o material, paga o ajudante — <span class="amarelo">e não sabe se sobrou.</span></h1>
+      <p class="sub">Neste vídeo eu mostro a conta que eu uso todo dia na <b>RP Renovations, em Tampa</b>, pra colocar o <b>custo antes do preço</b> — e saber se a obra dá lucro antes da primeira ferramenta.</p>
+    </div>
+    <div class="video">
+      <video id="vsl" controls preload="none" poster="poster-vsl.jpg" playsinline width="1280" height="720">
+        <source src="vsl-web.mp4" type="video/mp4">
+        Seu navegador não conseguiu carregar o vídeo.
+      </video>
+      <div class="video-legenda"><span>▶ Assista com som — legendado</span><span>Gravado em Tampa, FL</span></div>
+    </div>
+    <div class="acao">
+      <a class="btn" href="#oferta">Quero aprender a cobrar certo <span class="seta">→</span></a>
+      <div class="micro"><span>US$ 97, pagamento único</span><span>10 primeiras vagas</span><span>Acesso imediato</span></div>
+    </div>
+  </div>
+  <div class="prova-faixa">
+    <div class="wrap">
+      <div class="dado"><b>5,0★</b><span>nota no Google da RP Renovations</span></div>
+      <div class="dado"><b>125</b><span>avaliações de clientes reais</span></div>
+      <div class="dado"><b>+US$ 1M</b><span>em obras vendidas em 2026</span></div>
+      <!-- [SOB CONFIRMAÇÃO] 160+ orçamentos fechados em 2026 — não usar até o Rafael validar -->
+    </div>
+  </div>
+</div>
+
+<!-- DOR EM CENAS -->
+<section>
+  <div class="wrap">
+    <div class="estreito">
+      <div class="rotulo">Um dia comum</div>
+      <h2>Se o seu dia é assim, o problema <span class="amarelo">não é falta de obra.</span></h2>
+    </div>
+    <div class="cenas">
+      <div class="cena">
+        <div class="hora">06h40<small>NA CAMINHONETE</small></div>
+        <div><h3>Primeiro na obra, último a sair</h3><p>Você abre a obra, compra o que faltou na Home Depot, resolve o problema do ajudante e ainda vai medir outro serviço no fim da tarde. A empresa anda — mas só com você dentro dela.</p></div>
+      </div>
+      <div class="cena">
+        <div class="hora">22h15<small>NA MESA DA COZINHA</small></div>
+        <div><h3>O estimate sai no chute</h3><p>Você calcula os dias, multiplica por uma diária que parece boa e manda. Se o cliente aceita rápido demais, bate a dúvida: será que eu cobrei pouco?</p></div>
+      </div>
+      <div class="cena">
+        <div class="hora">Dia 30<small>NO EXTRATO DO BANCO</small></div>
+        <div><h3>O lucro sumiu e ninguém viu sair</h3><p>Gasolina, descarte, a ferramenta que quebrou, o retrabalho, as horas que você passou orçando obra que não fechou. Nada disso estava no preço. Saiu da sua margem.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FRASE-PONTE -->
+<div class="ponte">
+  <div class="wrap">
+    <p class="titulo">Quem chuta o preço trabalha o mês inteiro pra pagar custo.</p>
+    <p class="assina">— o que eu levei cinco anos de diária pra entender</p>
+  </div>
+</div>
+
+<!-- HISTÓRIA -->
+<section>
+  <div class="wrap historia">
+    <aside class="linha-tempo" aria-label="Linha do tempo do Rafael">
+      <div class="lt-cab">De onde eu vim</div>
+      <ol>
+        <li><b>De joelho no chão</b><span>Instalando piso pra outras empresas.</span></li>
+        <li><b>Os primeiros serviços próprios</b><span>E cerca de 5 anos cobrando por diária.</span></li>
+        <li><b>O custo antes do preço</b><span>A gestão entra a sério. O preço muda.</span></li>
+        <li><b>RP Renovations and Services LLC</b><span>Tampa, FL · 5,0★ no Google · 125 avaliações.</span></li>
+        <li class="agora"><b>2026</b><span>+US$ 1M em obras vendidas.</span></li>
+      </ol>
+    </aside>
+    <div class="texto">
+      <div class="rotulo">Quem ensina</div>
+      <h2 style="margin-bottom:26px">Eu comecei de joelho no chão, instalando piso.</h2>
+      <p>Depois comecei a pegar meus próprios serviços. E durante uns <b>cinco anos eu cobrei por diária</b>: calculava quantos dias a obra ia levar, multiplicava por um valor que achava bom e pronto. Se sobrava dinheiro na conta, parecia que tinha valido a pena.</p>
+      <p>O que eu não enxergava era o resto: o tempo que eu gastava visitando, medindo, comprando e supervisionando. A parte do seguro, do sistema e do marketing que cada obra precisava pagar. O risco que ficava fora do preço.</p>
+      <div class="citacao">Uma obra começa nas decisões tomadas antes da primeira ferramenta.</div>
+      <p>Quando eu passei a montar o preço com o custo na frente, a RP Renovations mudou de tamanho. Hoje eu faço estimate, venda e administrativo todos os dias, com obra real, cliente real e número real.</p>
+      <p><b>Eu não vivo de curso. Vivo da minha empresa de construção.</b> A Contractors Growth Club é onde eu documento esse método pra quem está construindo a própria empresa aqui nos EUA.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="metodo-topo">
+      <div><div class="rotulo">O curso</div><h2>Quatro etapas.<br>Uma conta que fecha.</h2></div>
+      <p>Cada etapa termina com uma tarefa feita na sua própria empresa — não com teoria pra guardar na gaveta.</p>
+    </div>
+    <!-- [PENDENTE: conferir se os entregáveis "Você sai com" batem com as aulas gravadas] -->
+    <div class="modulos">
+      <div class="modulo">
+        <div class="n">01</div>
+        <div class="verbo">Medir</div>
+        <h3>O mapa da sua operação</h3>
+        <p>Onde o dinheiro entra, onde ele vaza e o que depende só de você. Sem mapa não tem decisão — tem chute.</p>
+        <div class="sai">a lista de onde vem o seu dinheiro hoje, quanto sobra e em quantos dias você recebe.</div>
+      </div>
+      <div class="modulo">
+        <div class="n">02</div>
+        <div class="verbo">Contar</div>
+        <h3>Os custos antes do preço</h3>
+        <p>Material com perda, execução, logística, o seu tempo de gestão, marketing, overhead e reserva de risco. Os que ficam de fora são os que comem a margem.</p>
+        <div class="sai">os custos da sua empresa colocados no papel, um por um.</div>
+      </div>
+      <div class="modulo">
+        <div class="n">03</div>
+        <div class="verbo">Conferir</div>
+        <h3>O lucro real de cada obra</h3>
+        <p>Quanto sobrou de verdade, obra por obra — pra parar de aceitar trabalho que só ocupa a agenda e escolher o que dá lucro.</p>
+        <div class="sai">a sua última obra refeita com o custo completo.</div>
+      </div>
+      <div class="modulo">
+        <div class="n">04</div>
+        <div class="verbo">Segurar</div>
+        <h3>Preço sem medo do barato</h3>
+        <p>Quando você conhece o seu custo, sabe até onde pode ir — e onde não pode. O concorrente barato deixa de ditar o seu preço.</p>
+        <div class="sai">o seu limite de desconto, calculado antes da conversa com o cliente.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NA CONTA -->
+<section class="faixa-conta">
+  <div class="wrap na-conta">
+    <div>
+      <div class="rotulo">Um pedaço do método</div>
+      <h2 style="margin-bottom:22px">Perda não é lucro.</h2>
+      <p class="suave">Exemplo de uma linha só: o material. Quem cobra o que aparece no final esquece o que se perde nos recortes, o frete e a reposição. Na minha operação eu uso <b>18% de perda</b> como referência em alguns cálculos — é uma premissa minha, não uma regra universal.</p>
+      <p class="suave">No curso a gente faz isso com <b>todos</b> os custos, até chegar no preço.</p>
+    </div>
+    <div class="ficha" role="figure" aria-label="Exemplo de cálculo de material com perda">
+      <div class="cab"><span>Na conta</span><span>Custo 2 de 7</span></div>
+      <div class="linha-conta"><span>Material que aparece no final</span><span>US$ 2.000</span></div>
+      <div class="linha-conta"><span>+ Perda nos recortes <em>(18%)</em></span><span>US$ 360</span></div>
+      <div class="linha-conta total"><span>Material na conta</span><span>US$ 2.360</span></div>
+      <p class="nota">Frete e outros custos de fornecimento entram antes de definir a venda. Exemplo do e-book <i>Obra com Lucro — Os 7 Custos</i>. Os números mostram o raciocínio; não são tabela de preços.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA -->
+<section>
+  <div class="wrap prova">
+    <figure>
+      <img src="prova-cozinha.jpg" alt="Cozinha com armários brancos, bancada de mármore e ilha, reformada pela RP Renovations em Tampa, Flórida" loading="lazy" width="1080" height="810">
+      <figcaption class="legenda">Cozinha completa · RP Renovations · Tampa, FL</figcaption>
+    </figure>
+    <div>
+      <div class="rotulo">Prova, não promessa</div>
+      <h2 style="margin-bottom:24px">Isso não é teoria. <span class="amarelo">É a minha operação.</span></h2>
+      <div class="numeros">
+        <div class="numero"><b>5,0★</b><span>no Google</span></div>
+        <div class="numero"><b>125</b><span>avaliações</span></div>
+        <div class="numero"><b>+US$ 1M</b><span>vendidos em 2026</span></div>
+        <div class="numero"><b>Tampa</b><span>empresa real na Flórida</span></div>
+      </div>
+      <p class="suave" style="margin-top:18px;font-size:15px">Todos os números são da RP Renovations, a empresa que eu mapeio e precifico com este método. Pode conferir no Google.</p>
+      <!-- [PROVA PENDENTE] Quando houver alunos: 2–3 depoimentos com nome, cidade, serviço e foto, com autorização por escrito. -->
+    </div>
+  </div>
+</section>
+
+<!-- PRA QUEM -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="rotulo">Antes de comprar</div>
+    <h2 style="margin-bottom:34px">Pra quem é. <span class="suave">E pra quem não é.</span></h2>
+    <div class="pra-quem">
+      <div class="sim">
+        <h3>É pra você se</h3>
+        <ul>
+          <li>Você é ajudante ou sub e quer começar a pegar serviço próprio cobrando como empresa.</li>
+          <li>Você já tem LLC, tem obra, mas não sabe dizer quanto sobrou da última.</li>
+          <li>Você perde orçamento pro mais barato e não sabe até onde pode baixar.</li>
+          <li>Você quer aprender com quem está na obra hoje, em português.</li>
+        </ul>
+      </div>
+      <div class="nao">
+        <h3>Não é pra você se</h3>
+        <ul>
+          <li>Você procura um jeito de ganhar dinheiro sem trabalhar na construção.</li>
+          <li>Você quer tabela de preço pronta pra copiar — aqui você aprende a montar a sua.</li>
+          <li>Você precisa de preparatório pra prova de licença. Isso é outro curso.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta" class="oferta-sec">
+  <div class="wrap">
+    <div class="oferta">
+      <div class="topo-oferta">
+        <span class="lote">Lote de lançamento · 10 primeiras inscrições</span>
+        <h2>Da Diária ao Subcontractor</h2>
+        <p class="suave" style="margin-top:10px">Tudo o que entra com a sua inscrição:</p>
+      </div>
+      <ul class="pilha">
+        <li><b>O curso completo</b><span>As 4 etapas — medir, contar, conferir e segurar o preço — com tarefas na sua própria empresa.</span><i>Curso</i></li>
+        <li><b>1 mês da plataforma, grátis</b><span>Plano Starter (US$ 9,90) incluso. É lá dentro que você assiste — sem pagar nada a mais.</span><i>US$ 9,90</i></li>
+        <li><b>E-book <i style="all:unset;font-style:italic">De Sub a Contractor</i></b><span>Os 8 passos pra fechar obra direto com o cliente final, com 3 scripts em inglês pra primeira ligação.</span><i>Bônus</i></li>
+        <li><b>E-book <i style="all:unset;font-style:italic">Obra com Lucro — Os 7 Custos</i></b><span>A conta completa de uma obra de US$ 20 mil, linha por linha, e o checklist antes de mandar o preço.</span><i>Bônus</i></li>
+      </ul>
+      <div class="fecho">
+        <div class="preco"><sup>US$</sup>97</div>
+        <div class="preco-sub">Pagamento único · Não é assinatura</div>
+        <a class="btn btn-off" href="#" data-checkout="PENDENTE" aria-disabled="true">Garantir minha vaga <span class="seta">→</span></a>
+        <div class="micro"><span>Checkout seguro com termos visíveis antes do pagamento</span><span>Abre em breve</span></div>
+        <!-- [PENDENTE: confirmar garantia] Se o Rafael aprovar, descomentar:
+        <div class="micro" style="margin-top:16px;color:var(--texto)"><b>Garantia de 7 dias:</b> se não fizer sentido pra você, peça o reembolso no WhatsApp e eu devolvo 100%, sem pergunta.</div>
+        -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAPTURA -->
+<section>
+  <div class="wrap captura">
+    <div class="capa-ebook" aria-hidden="true">
+      <div class="autor">RAFAEL PORFIRIO</div>
+      <div><div class="t">De sub a contractor</div><p class="s" style="margin-top:12px">Como parar de esperar o GC ligar e fechar obra direto com o cliente</p></div>
+      <div class="cotas"><span>3.20</span><span>5.60</span><span>2.80</span><span>4.10</span></div>
+    </div>
+    <div>
+      <div class="rotulo">Ainda não é a sua hora?</div>
+      <h2>Comece pelo e-book. É grátis.</h2>
+      <p class="suave" style="margin-top:16px">Os 8 passos de sub a contractor e os 3 scripts em inglês pra primeira ligação com o cliente. Você recebe no WhatsApp e entra na lista de aviso das próximas turmas.</p>
+      <form id="form-lead">
+        <label>Seu nome<input type="text" id="lead-nome" autocomplete="name" required></label>
+        <label>Seu WhatsApp, com código do país<input type="tel" id="lead-whats" placeholder="+1 813 000 0000" autocomplete="tel" required></label>
+        <button class="btn btn-secundario" type="submit">Receber o e-book no WhatsApp</button>
+      </form>
+      <div class="micro">Ao enviar, o WhatsApp abre com a mensagem pronta. É só apertar enviar.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0">
+  <div class="wrap estreito">
+    <div class="rotulo">Dúvidas</div>
+    <h2 style="margin-bottom:28px">Perguntas que me fazem no WhatsApp</h2>
+    <div class="faq">
+      <details><summary>Preciso já ter empresa aberta para fazer o curso?</summary><p>Não. O curso foi feito para quem ainda trabalha como ajudante ou subcontratado e quer estruturar a própria operação — e também para quem já tem empresa e quer enxergar o custo real dela.</p></details>
+      <details><summary>O curso é em português?</summary><p>Sim, todo em português. Os termos da obra aparecem em inglês, do jeito que você já usa no dia a dia: estimate, GC, sub, overhead, markup.</p></details>
+      <details><summary>Como recebo o acesso depois de pagar?</summary><p>O acesso é imediato dentro da plataforma Contractors Growth Club, logo após a confirmação do pagamento. Sua compra já inclui 1 mês grátis do plano Starter, então você não paga nada a mais para entrar. Assiste no seu ritmo, pelo celular ou computador.</p></details>
+      <details><summary>O pagamento é único ou é mensalidade?</summary><p>É pagamento único de US$ 97 neste lote de lançamento. Não é assinatura. O mês de plataforma incluso é cortesia.</p></details>
+      <details><summary>Serve para quem ainda é ajudante ou subcontratado?</summary><p>Sim — esse é exatamente o ponto de partida: sair da diária, mapear a operação e aprender a precificar como empresa, não como mão de obra.</p></details>
+      <details><summary>E depois do curso, qual é o próximo passo?</summary><p>Dentro da plataforma existe uma escada completa: os próximos cursos, o Kit Empresa Completa e a Mentoria 1:1 comigo. Você sobe no seu ritmo, sem obrigação de comprar nada além do curso.</p></details>
+      <details><summary>O curso ensina a tirar licença ou abrir a LLC?</summary><p>Não. O foco é custo, preço e lucro da operação. Licença, permit, seguro e imposto dependem do seu estado e do serviço — confirme com o building department, um CPA e um corretor de seguros.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FECHO -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cota" aria-hidden="true">PRÓXIMA OBRA</div>
+    <div class="carta" style="margin-top:56px">
+      <h2 style="margin-bottom:24px">A sua próxima obra pode ser a primeira <span class="amarelo">com o custo antes do preço.</span></h2>
+      <p>Você já sabe fazer a obra. Isso ninguém precisa te ensinar. O que separa o sub que vive apertado do contractor que escolhe obra é uma conta feita antes — e a coragem de mandar o preço que ela mostra.</p>
+      <p>Eu levei cinco anos pra aprender isso sozinho. Você pode fazer a sua primeira conta essa semana.</p>
+      <div class="assina-nome">— Rafael</div>
+      <p style="margin-top:28px"><a class="btn" href="#oferta">Quero minha vaga — US$ 97 <span class="seta">→</span></a></p>
+      <p class="ps"><b>P.S.</b> Se você leu até aqui, faz um teste: pega o último orçamento que você mandou e tenta responder quanto dele era o seu tempo de visita, medição e compra. Se não souber, é por aí que o curso começa.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Contractors Growth Club · Rafael Porfírio · Tampa, Flórida</span>
+    <span>Conteúdo educacional. Resultados individuais variam — nenhum número nesta página é promessa de ganho.</span>
+    <!-- [PENDENTE: links de Termos de Uso e Política de Privacidade antes de ligar o Pixel] -->
+  </div>
+</footer>
+
+<div class="barra-fixa" id="barra">
+  <div class="info"><b>US$ 97</b>pagamento único</div>
+  <a class="btn" href="#oferta">Garantir vaga →</a>
+</div>
+
+<script>
+(function(){
+  var CHECKOUT_URL = ''; // [PENDENTE: LINK CHECKOUT] ex.: 'https://buy.stripe.com/...'
+  var WHATS = '18139703974';
+  window.dataLayer = window.dataLayer || [];
+  function ev(name, params){ try{ window.dataLayer.push(Object.assign({event:name}, params||{})); if(window.fbq){ var map={begin_checkout:'InitiateCheckout',generate_lead:'Lead'}; if(map[name]) fbq('track', map[name]); } }catch(e){} }
+
+  // Botão de compra — só checkout (regra D4). Sem link do Stripe = desabilitado. Nunca WhatsApp.
+  document.querySelectorAll('[data-checkout]').forEach(function(a){
+    if(CHECKOUT_URL){ a.href = CHECKOUT_URL + (location.search||''); a.removeAttribute('data-checkout'); a.removeAttribute('aria-disabled'); a.classList.remove('btn-off'); }
+    a.addEventListener('click', function(e){
+      if(!CHECKOUT_URL){ e.preventDefault(); return; }
+      ev('begin_checkout', {value:97, currency:'USD'});
+    });
+  });
+
+  // Formulário → WhatsApp
+  var f = document.getElementById('form-lead');
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = document.getElementById('lead-nome').value.trim();
+    var whats = document.getElementById('lead-whats').value.trim();
+    ev('generate_lead', {method:'whatsapp'});
+    var msg = 'Olá, Rafael! Sou ' + nome + ' (' + whats + '). Quero receber o e-book gratuito De Sub a Contractor.';
+    window.open('https://wa.me/' + WHATS + '?text=' + encodeURIComponent(msg), '_blank');
+  });
+
+  // Progresso do vídeo
+  var v = document.getElementById('vsl'), marcos = {25:0,50:0,75:0,95:0};
+  v.addEventListener('timeupdate', function(){
+    if(!v.duration) return; var p = v.currentTime / v.duration * 100;
+    for(var k in marcos){ if(!marcos[k] && p >= +k){ marcos[k]=1; ev('video_progress',{percent:+k}); } }
+  });
+
+  // Barra fixa no mobile: aparece depois do vídeo, some na oferta
+  var barra = document.getElementById('barra'), oferta = document.getElementById('oferta');
+  if('IntersectionObserver' in window){
+    var passouVideo=false, naOferta=false;
+    function upd(){ barra.classList.toggle('on', passouVideo && !naOferta); }
+    new IntersectionObserver(function(es){ passouVideo = es[0].boundingClientRect.bottom < 0; upd(); }).observe(v);
+    new IntersectionObserver(function(es){ naOferta = es[0].isIntersecting; upd(); },{threshold:.15}).observe(oferta);
+  }
+})();
+</script>
+</body>
+</html>
