@@ -1,0 +1,58 @@
+{
+  "_leia": "MODELO de briefing. Tudo marcado EXEMPLO deve ser trocado por dado REAL do cliente antes de publicar. Nunca publique avaliação inventada.",
+  "oficio": "cozinha",
+  "empresa": {
+    "nome": "Exemplo Kitchen & Bath LLC",
+    "telefone": "(813) 555-0142",
+    "whatsapp": "18135550142",
+    "cidades": ["Tampa, FL", "Brandon, FL", "Riverview, FL", "Wesley Chapel, FL"],
+    "desde": "2019",
+    "licenca": "",
+    "seguro": true,
+    "nota_google": "5.0",
+    "total_avaliacoes": "48",
+    "google_avaliacoes_url": "",
+    "site": "",
+    "endereco": { "addressLocality": "Tampa", "addressRegion": "FL" }
+  },
+  "dono": {
+    "nome": "EXEMPLO — Nome do Dono",
+    "origem": "from Minas Gerais, Brazil",
+    "frase": "EXEMPLO — I don't give a price before I see the house.",
+    "foto": "",
+    "historia": [
+      "EXEMPLO — Started installing cabinets for other companies in 2016. Opened the company in 2019.",
+      "EXEMPLO — Today every project still has the owner on site at the start and at the walkthrough."
+    ]
+  },
+  "marca": { "cor": "#2B3A55", "logo": "" },
+  "hero": {
+    "rotulo": "Kitchens & bathrooms · Tampa Bay",
+    "titulo": "Kitchens built around how your family actually cooks.",
+    "subtitulo": "EXEMPLO — Written scope before any price, daily cleanup, and the owner on every walkthrough."
+  },
+  "servicos": [
+    { "nome": "Kitchen remodeling", "descricao": "Cabinets, countertops, backsplash and lighting — planned as one project, not four.", "foto": "../../prova-cozinha.jpg", "alt": "White shaker kitchen with marble countertops and island in Tampa, FL" },
+    { "nome": "Bathroom remodeling", "descricao": "EXEMPLO — Walk-in showers, vanities and tile, with waterproofing done right.", "foto": "" },
+    { "nome": "Flooring", "descricao": "EXEMPLO — Tile and LVP installed level, with transitions that don't trip anyone.", "foto": "" }
+  ],
+  "diferenciais": [
+    { "titulo": "Written scope before any price", "texto": "You see exactly what is included — and what isn't — before you sign." },
+    { "titulo": "Daily cleanup", "texto": "Tools put away and floors swept every afternoon. You still live there." },
+    { "titulo": "One person to call", "texto": "The owner answers. No call centers, no passing you around." }
+  ],
+  "portfolio": [
+    { "src": "../../prova-cozinha.jpg", "alt": "Finished kitchen with island, quartz-look countertops and recessed lighting", "legenda": "Kitchen remodel · Tampa, FL", "w": 1080, "h": 810 },
+    { "src": "../../prova-cozinha.jpg", "alt": "EXEMPLO — trocar por outra obra real", "legenda": "EXEMPLO — Serviço · Cidade", "w": 1080, "h": 810 }
+  ],
+  "avaliacoes": [
+    { "nome": "EXEMPLO — Nome", "cidade": "Brandon, FL", "servico": "Kitchen", "nota": 5, "texto": "EXEMPLO — copie aqui o texto real de uma avaliação do Google, com autorização." }
+  ],
+  "faq": [
+    { "p": "Are you licensed and insured?", "r": "EXEMPLO — We carry general liability insurance and can send the certificate before we start." },
+    { "p": "How long does a kitchen remodel take?", "r": "EXEMPLO — Most kitchens take 3 to 6 weeks after materials arrive. You get a schedule in writing." },
+    { "p": "Do you pull permits?", "r": "EXEMPLO — Yes, when the work requires one. It is listed in the estimate." },
+    { "p": "How do payments work?", "r": "EXEMPLO — A deposit to schedule, progress payments by stage, and the final after the walkthrough." }
+  ],
+  "formulario_endpoint": ""
+}
