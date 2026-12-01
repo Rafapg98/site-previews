@@ -123,6 +123,11 @@ section h2{font-size:clamp(24px,4.4vw,38px);margin-bottom:26px}
 form{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 input{flex:1 1 220px;background:#0d0d0d;border:1px solid #333;color:var(--texto);padding:15px 16px;font-size:16px;border-radius:4px}
 input:focus{outline:2px solid var(--amarelo);border-color:transparent}
+textarea{width:100%;background:#0d0d0d;border:1px solid #333;color:var(--texto);padding:15px 16px;font-size:16px;border-radius:4px;font-family:inherit;resize:vertical;min-height:110px}
+textarea:focus{outline:2px solid var(--amarelo);border-color:transparent}
+.duvida-box{background:var(--cinza);border:1px solid #262626;padding:28px;max-width:760px;margin:0 auto;text-align:center}
+.duvida-box form{display:flex;flex-direction:column;gap:12px}
+.duvida-box .btn{width:100%}
 details{background:var(--cinza);border:1px solid #262626;margin-bottom:12px;padding:18px 22px}
 summary{font-weight:800;cursor:pointer;font-size:16px}
 details p{color:var(--suave);margin-top:10px;font-size:15px}
@@ -490,6 +495,22 @@ footer{border-top:1px solid #262626;padding:26px 0;color:#9a9a9a;font-size:13px;
   </div>
 </section>
 
+<section style="padding-top:0" aria-labelledby="titulo-duvida">
+  <div class="wrap">
+    <div class="kicker">Ficou alguma dúvida?</div>
+    <h2 id="titulo-duvida">Deixe aqui sua dúvida</h2>
+    <p style="color:var(--suave);max-width:820px;margin-bottom:26px;font-size:16px">Se você sentiu que ficou faltando alguma coisa nesta página, escreve aqui embaixo. Eu leio pessoalmente e respondo — e a sua dúvida pode virar conteúdo novo dentro da plataforma.</p>
+    <div class="duvida-box">
+      <form id="form-duvida">
+        <label class="sr-only" for="duvida-texto">Sua dúvida</label>
+        <textarea id="duvida-texto" name="duvida" placeholder="Escreva sua dúvida aqui..." required></textarea>
+        <button class="btn" type="submit">Enviar minha dúvida</button>
+      </form>
+      <div class="micro">Ao enviar, você é direcionado ao WhatsApp com a sua dúvida já escrita. É só apertar enviar.</div>
+    </div>
+  </div>
+</section>
+
 <section style="padding-top:0" aria-labelledby="titulo-espera">
   <div class="wrap">
     <div class="kicker">Próximos degraus</div>
@@ -569,6 +590,13 @@ document.querySelectorAll('.form-espera').forEach(function(f){
     var msg = 'Olá, Rafael! Sou ' + nome + ' (' + whats + '). ' + f.getAttribute('data-msg') + '.';
     window.open('https://wa.me/18139703974?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
+});
+// Caixa de dúvida: mesma lógica das listas (texto livre → wa.me com a mensagem pronta)
+document.getElementById('form-duvida').addEventListener('submit', function(e){
+  e.preventDefault();
+  var duvida = document.getElementById('duvida-texto').value.trim();
+  var msg = 'Olá, Rafael! Minha dúvida: ' + duvida;
+  window.open('https://wa.me/18139703974?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 });
 // Barra fixa mobile: some enquanto a caixa da oferta está na tela (evita CTA duplicado)
 (function(){
