@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Por dentro da plataforma — Contractors Growth Club</title>
+<meta name="description" content="Veja tudo que tem dentro da Contractors Growth Club: cursos, Kit Empresa Completa, mentoria, conteúdo semanal e e-books — sem precisar criar conta.">
+<style>
+  :root{ --navy:#001635; --navy2:#0a2450; --gold:#c9a227; --gold2:#e6c65c; --ink:#14202e; --muted:#5b6b7c; --bg:#f6f7f9; --card:#ffffff; --line:#e3e7ee; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{background:var(--navy);color:#fff;padding:14px 0}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:800;letter-spacing:.4px;font-size:18px}
+  .brand span{color:var(--gold)}
+  .hcta{background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;padding:9px 16px;border-radius:8px;font-size:14px}
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:52px 0 44px}
+  .hero h1{font-size:clamp(28px,4.6vw,44px);line-height:1.15;font-weight:800;max-width:760px}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p{margin-top:14px;font-size:17px;color:#cfd9e6;max-width:680px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .chip{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:13.5px;color:#eef2f7}
+  .chip b{color:var(--gold2)}
+  /* ===== VIDEO SLOT (Rafael) ===== */
+  .videoslot{background:#000;border:2px dashed var(--gold);border-radius:14px;aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;margin:34px 0 6px;color:#fff}
+  .videoslot .t1{font-size:clamp(17px,2.6vw,24px);font-weight:800;letter-spacing:.3px}
+  .videoslot .t2{margin-top:8px;font-size:14.5px;color:#b9c6d6;max-width:520px}
+  .videonote{font-size:12.5px;color:#8fa2b8;text-align:center}
+  section{padding:44px 0 8px}
+  h2{font-size:clamp(22px,3.4vw,30px);font-weight:800;color:var(--navy)}
+  .sub{color:var(--muted);margin-top:6px;font-size:15.5px;max-width:720px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .card .tag{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--navy);background:#f0e3b2;border-radius:6px;padding:3px 8px}
+  .card h3{font-size:18px;line-height:1.3;color:var(--navy)}
+  .card p{font-size:14.5px;color:var(--muted);flex:1}
+  .card .price{font-size:20px;font-weight:800;color:var(--navy)}
+  .card .price small{font-size:13px;color:var(--muted);font-weight:600}
+  .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:22px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .item h3{font-size:16.5px;color:var(--navy)}
+  .item p{font-size:14.5px;color:var(--muted);margin-top:4px}
+  .free{color:#1d7a3a;font-weight:800;font-size:12px;letter-spacing:.6px;text-transform:uppercase}
+  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+  .plan{background:var(--navy);color:#fff;border-radius:14px;padding:24px;text-align:center}
+  .plan h3{font-size:17px;letter-spacing:.4px}
+  .plan .p{font-size:32px;font-weight:800;color:var(--gold);margin:8px 0 2px}
+  .plan small{color:#b9c6d6}
+  .cta{background:var(--navy);border-radius:16px;color:#fff;text-align:center;padding:40px 24px;margin:44px 0}
+  .cta h2{color:#fff}
+  .cta p{color:#cfd9e6;margin:10px auto 20px;max-width:560px}
+  .btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;text-decoration:none;padding:14px 28px;border-radius:10px;font-size:16px}
+  footer{padding:26px 0 40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">CONTRACTORS <span>GROWTH CLUB</span></div>
+    <a class="hcta" href="https://www.contractorsgrowth.online">Entrar na plataforma</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Tudo que tem dentro da plataforma — <em>antes de você entrar</em></h1>
+    <p>Esta página é a vitrine aberta da Contractors Growth Club: os cursos, os serviços, o conteúdo semanal e os materiais gratuitos que quem é membro acessa. Sem criar conta, sem compromisso — olhe tudo e decida com calma.</p>
+    <div class="chips">
+      <div class="chip"><b>5,0 ★</b> no Google</div>
+      <div class="chip"><b>127</b> avaliações de clientes reais</div>
+      <div class="chip"><b>+US$ 1M</b> em obras vendidas em 2026</div>
+      <div class="chip">Empresa real em <b>Tampa, FL</b></div>
+    </div>
+
+    <!-- ============================================================
+         VIDEO-RAFAEL: este bloco é o espaço do vídeo do Rafael
+         apresentando tudo que tem dentro da plataforma.
+         Para publicar o vídeo, substituir TODA esta div.videoslot
+         pelo embed/player do vídeo (manter width 100%).
+         ============================================================ -->
+    <div class="videoslot">
+      <div class="t1">▶ Vídeo de apresentação da plataforma</div>
+      <div class="t2">Neste espaço entra o vídeo do Rafael mostrando, por dentro, cada curso e cada área da Contractors Growth Club.</div>
+    </div>
+    <div class="videonote">Vídeo em gravação — em breve aqui.</div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Cursos e produtos dentro da plataforma</h2>
+    <p class="sub">A escada completa: do primeiro degrau — sair da diária — até a mentoria individual com o Rafael. Cada item é comprado uma vez e fica seu dentro da plataforma.</p>
+    <div class="grid">
+
+      <div class="card">
+        <div class="tag">Curso · entrada</div>
+        <h3>Da Diária ao Subcontractor</h3>
+        <p>O curso de entrada, em 7 aulas: mapear a sua operação inteira e precificar com o custo real antes do preço — o método usado todos os dias na RP Renovations. Inclui 1 mês grátis do plano Starter.</p>
+        <div class="price">US$ 97 <small>pagamento único</small></div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Serviço · feito pra você</div>
+        <h3>Kit Empresa Completa</h3>
+        <p>A sua empresa montada por nós: Google Setup com abertura da LLC no seu estado (taxa inclusa), website + folder, dashboard profissional, templates de invoice/estimate com proteção, kit de QR codes e identidade visual. Bônus: 2 meses de plataforma grátis (Growth).</p>
+        <div class="price">US$ 897 <small>· US$ 697 com o cupom JATENHOEMPRESA</small></div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Serviço · limpeza</div>
+        <h3>Kit House Clean</h3>
+        <p>O mesmo Kit Empresa Completa, adaptado pra empresas de limpeza residencial e comercial: empresa aberta, Google, website, dashboard e documentos — pronto pra operar.</p>
+        <div class="price">US$ 897 <small>· US$ 697 com o cupom JATENHOEMPRESA</small></div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Mentoria 1:1</div>
+        <h3>Mentoria 1:1 — Rafael Porfirio</h3>
+        <p>6 sessões ao vivo de ±1 hora, agendadas depois do diagnóstico da sua empresa. Inclui os cupons dos fornecedores do Rafael (5% de desconto em qualquer pedido) e acesso privilegiado às oportunidades de trabalho dos investidores da rede dele. Bônus: 3 meses de plataforma grátis.</p>
+        <div class="price">US$ 2.997</div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Curso</div>
+        <h3>Minha Equipe de IA</h3>
+        <p>O sistema de inteligência artificial que roda a operação da RP: foi com ele que o Rafael diminuiu 3 funcionários da empresa e hoje sobram +US$ 8.000. O passo a passo pra montar a sua equipe de IA.</p>
+        <div class="price">US$ 197 <small>pagamento único</small></div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Serviço · empresas</div>
+        <h3>Ecossistema para Empresas</h3>
+        <p>O pacote completo de automação pra sua empresa: Contabilidade com IA e Recepcionista de IA trabalhando juntas dentro da sua operação — vendidos somente dentro do Ecossistema.</p>
+        <div class="price">US$ 397</div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Mini-curso</div>
+        <h3>Contabilidade com IA para Contractors</h3>
+        <p>Como organizar o ano inteiro de extratos da sua empresa com IA e entregar a contabilidade pronta pro seu contador — sem pilha de papel e sem retrabalho.</p>
+        <div class="price">US$ 27,90</div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Mini-curso</div>
+        <h3>Como Cobrar e Não Levar Calote (Invoices &amp; Estimates)</h3>
+        <p>Estimates e invoices do jeito certo: o documento que protege você antes, durante e depois da obra — e o processo de cobrança que faz o cliente pagar.</p>
+        <div class="price">US$ 29,90</div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Serviço · aplicações</div>
+        <h3>Aplicações para o seu ramo na construção</h3>
+        <p>Nós fazemos as suas aplicações: empresas grandes, comerciais e GCs que contratam subs — no seu trade e em qualquer estado dos EUA — com auxílio em todo o processo até você entrar na empresa.</p>
+        <div class="price">US$ 197 <small>pagamento único</small></div>
+      </div>
+
+      <div class="card">
+        <div class="tag">Serviço · mensal</div>
+        <h3>Cuidado Google + Website + Instagram</h3>
+        <p>Cuidado contínuo da sua presença: perfil no Google, website e Instagram cuidados mês a mês, pra sua empresa continuar aparecendo e vendendo.</p>
+        <div class="price">US$ 297<small>/mês</small></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Conteúdo de membro — toda semana</h2>
+    <p class="sub">Além dos cursos, quem assina a plataforma recebe conteúdo novo toda semana e materiais que ficam sempre disponíveis.</p>
+    <div class="list">
+      <div class="item">
+        <div class="free">Sempre grátis</div>
+        <h3>Boas-vindas + Tour pela plataforma</h3>
+        <p>Os dois vídeos de entrada: o Rafael recebe você e mostra como usar cada área da sua plataforma.</p>
+      </div>
+      <div class="item">
+        <div class="free">Sempre grátis</div>
+        <h3>MAPA — Da Diária aos US$ 2M</h3>
+        <p>Os 35 passos da jornada do contractor, da diária ao empresário: em qual degrau você está e qual é o próximo.</p>
+      </div>
+      <div class="item">
+        <div class="free">Sempre grátis</div>
+        <h3>E-book — De Sub a Contractor</h3>
+        <p>O caminho pra sair da posição de sub e virar contractor de verdade.</p>
+      </div>
+      <div class="item">
+        <div class="free">Sempre grátis</div>
+        <h3>E-book — Obra com Lucro: Os 7 Custos</h3>
+        <p>Os 7 custos que comem a margem da obra — e como enxergar cada um antes de fechar o preço.</p>
+      </div>
+      <div class="item">
+        <h3>Dicas de obra em vídeo</h3>
+        <p>Vídeos curtos e diretos da operação real: o folder da empresa, como explicar cada etapa no estimate, o material certo pro banheiro, indicação que vira bola de neve, aceitar cartão de crédito e mais.</p>
+      </div>
+      <div class="item">
+        <h3>Dica da Semana</h3>
+        <p>Toda semana, uma dica nova de obra, venda ou operação — direto do que está acontecendo na RP Renovations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Planos da plataforma</h2>
+    <p class="sub">A assinatura libera o conteúdo semanal e a área de membro. Os cursos e serviços são comprados à parte, uma única vez, e ficam seus.</p>
+    <div class="plans">
+      <div class="plan"><h3>STARTER</h3><div class="p">US$ 9,90</div><small>por mês</small></div>
+      <div class="plan"><h3>GROWTH</h3><div class="p">US$ 24,90</div><small>por mês</small></div>
+      <div class="plan"><h3>PRO</h3><div class="p">US$ 39,90</div><small>por mês</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta">
+    <h2>Quer ver por dentro de verdade?</h2>
+    <p>Entre na plataforma, crie sua conta e comece pelo conteúdo gratuito. O curso Da Diária ao Subcontractor já libera 1 mês do plano Starter incluso.</p>
+    <a class="btn" href="https://www.contractorsgrowth.online">Acessar a plataforma</a>
+  </div>
+</div>
+
+<footer>
+  Contractors Growth Club LLC · Tampa, Flórida · Página de vitrine — os preços e condições valem os exibidos no checkout da plataforma.
+</footer>
+
+</body>
+</html>
