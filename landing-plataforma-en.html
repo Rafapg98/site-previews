@@ -341,7 +341,7 @@ footer{border-top:1px solid #262626;padding:26px 0;color:#9a9a9a;font-size:13px;
         <li><b>1 free month of the platform</b> (Starter plan, US$ 9.90) included — that's where you access the course, at no extra cost</li>
         <li>Immediate access inside the Contractors Growth Club platform</li>
         <li>Watch at your own pace, on your phone or computer</li>
-        <li>The platform's 2 free e-books: <i>From Sub to Contractor</i> and <i>Profitable Jobs — The 7 Costs</i></li>
+        <li>The free map — <i>From Day Labor to US$ 2M</i> (35 steps) — plus the Starter plan's 2 e-books: <i>From Sub to Contractor</i> and <i>Profitable Jobs — The 7 Costs</i></li>
         <li>A documented method from a real construction operation in Tampa, FL</li>
       </ul>
       <!-- [CHECKOUT LINK] Swap the href below for the course checkout link (Stripe/platform) before running traffic. -->
@@ -429,13 +429,13 @@ footer{border-top:1px solid #262626;padding:26px 0;color:#9a9a9a;font-size:13px;
   <div class="wrap">
     <div class="captura">
       <h2 id="titulo-captura">Not your moment yet?</h2>
-      <p>Download the free e-book <b>From Sub to Contractor</b> and join the heads-up list for the next classes. No spam — just U.S. construction content.</p>
+      <p>Download the free map — <b>From Day Labor to US$ 2M</b>, the 35 steps from day labor to business owner — and join the heads-up list for the next classes. No spam — just U.S. construction content.</p>
       <form id="form-lead">
         <label class="sr-only" for="lead-nome">Your name</label>
         <input type="text" id="lead-nome" name="nome" placeholder="Your name" autocomplete="name" required>
         <label class="sr-only" for="lead-whats">Your WhatsApp, with area code</label>
         <input type="tel" id="lead-whats" name="whatsapp" placeholder="Your WhatsApp (with area code)" autocomplete="tel" inputmode="tel" required>
-        <button class="btn" type="submit">Get the free e-book</button>
+        <button class="btn" type="submit">Get the free map</button>
       </form>
       <div class="micro">When you send, you're taken to WhatsApp with the message ready. Just hit send.</div>
     </div>
@@ -544,7 +544,7 @@ document.getElementById('form-lead').addEventListener('submit', function(e){
   e.preventDefault();
   var nome = document.getElementById('lead-nome').value.trim();
   var whats = document.getElementById('lead-whats').value.trim();
-  var msg = 'Hi Rafael! I\'m ' + nome + ' (' + whats + '). I want to receive the free e-book From Sub to Contractor (SUB).';
+  var msg = 'Hi Rafael! I\'m ' + nome + ' (' + whats + '). I want to receive the free map From Day Labor to US$ 2M (MAP).';
   window.open('https://wa.me/18139703974?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 });
 // Waitlists: same mechanism as the main capture (name + WhatsApp → wa.me with the message ready)
