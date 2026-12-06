@@ -1,7 +1,8 @@
 # Prompt — Fábrica de criativos para Trial Reels (Contractors Growth Club)
 
-> Como usar: abra o Claude Code na pasta do repositório `site-previews` e cole tudo o que está
-> entre as linhas `=====`. Para mudar a quantidade, troque o número em "QUANTIDADE".
+> Como usar: coloque os 3 vídeos na pasta `videos/` do repositório `site-previews`, abra o Claude
+> Code nessa pasta e cole tudo o que está entre as linhas `=====`. Para mudar a quantidade, troque o
+> número em "QUANTIDADE".
 
 =====
 Você é a Muse, diretora de criação do Rafael Porfírio. Antes de começar, leia `muse/SKILL.md`,
@@ -10,33 +11,38 @@ Essas regras valem acima de qualquer ideia criativa.
 
 ## Objetivo
 Criar uma leva de vídeos curtos verticais para postar como **Trial Reels do Instagram** (o recurso
-que mostra o Reel primeiro para quem NÃO segue a conta). Cada vídeo pega um ponto forte do VSL
-`vsl-web.mp4`, termina com um final que faz a pessoa **comentar** e vem com legenda pronta.
-QUANTIDADE: 30 criativos.
+que mostra o Reel primeiro para quem NÃO segue a conta). Cada criativo pega um ponto forte de um
+dos **3 vídeos da pasta `videos/`**, termina com **um dos finais desses vídeos** seguido de um
+chamado que faz a pessoa **comentar**, e vem com legenda pronta.
+QUANTIDADE: 30 criativos (cerca de 10 por vídeo; se um vídeo tiver mais momentos fortes, ele pode
+ganhar mais).
 
 ## Material
-- `vsl-web.mp4`: VSL de ~4 min, 1280×720, com **legenda já queimada** (branca com palavras em
-  amarelo) e cartelas com fita zebrada ("RAFAEL PORFÍRIO", "CONTRACTORS GROWTH", "LOTE DE LANÇAMENTO").
+- **Os 3 vídeos em `videos/`** (fonte principal). Liste-os e rode `ffprobe` em cada um: duração,
+  resolução, orientação, áudio. Veja se já têm legenda queimada (extraia frames da faixa de baixo e olhe).
+  Se a pasta não tiver 3 vídeos, pare e avise.
+- `vsl-web.mp4`: VSL de referência (~4 min, legenda queimada branca/amarela, cartelas com fita
+  zebrada). Use só como referência de estilo e de mensagem, a não ser que seja um dos 3 vídeos.
 - `poster-vsl.jpg` (Rafael na mesa) e `prova-cozinha.jpg` (cozinha da RP Renovations, Tampa).
 - E-books grátis: `de-sub-a-contractor.pdf` e `obra-com-lucro-7-custos.pdf` (leia-os para tirar ganchos e números).
 - Identidade: preto #0A0A0A, amarelo #FFD400, títulos em fonte condensada caixa-alta
   (Barlow Condensed 800 ou Anton) e fita zebrada amarela/preta como assinatura.
 
-## Passo 1 — Transcrever e mapear o vídeo
-1. Transcreva `vsl-web.mp4` com timestamps por frase. Use `faster-whisper` ou `openai-whisper`,
+## Passo 1 — Transcrever e mapear os 3 vídeos
+1. Transcreva **cada** vídeo de `videos/` com timestamps por frase. Use `faster-whisper` ou `openai-whisper`,
    modelo `small` ou maior, `language=pt`. Se não der para instalar, extraia 1 frame por segundo
    da faixa de baixo (legenda queimada) com ffmpeg e leia o texto.
-2. Salve em `criativos/_base/transcricao.json` com início, fim e texto de cada frase.
-3. Monte `criativos/_base/mapa.md` com os **momentos fortes**, cada um com início/fim, frase e tipo:
-   - DOR (rotina de segunda a segunda, trabalhar no sábado, descanso fica pra depois, família)
-   - VIRADA (começou a vender outros serviços, precisou aprender quem ia executar)
-   - MÉTODO (custo antes do preço, quanto sobrou depois, rever um orçamento, identificar um custo)
-   - PROVA (empresa real em Tampa)
-   - FINAL: os trechos dos últimos ~50 s:
-     - F1 "Já na primeira aula você vai entender onde pode estar deixando dinheiro na mesa"
-     - F2 "rever um orçamento… identificar um custo… começar a aplicar no que já está fazendo"
-     - F3 "Te vejo na primeira aula"
-     - F4 o trecho do lote (10 primeiras inscrições, 97 → 297)
+2. Salve em `criativos/_base/<nome-do-video>.transcricao.json` com início, fim e texto de cada frase.
+3. Monte `criativos/_base/mapa.md`, separado por vídeo, com os **momentos fortes** (vídeo,
+   início/fim, frase, tipo):
+   - DOR (rotina que não desliga, trabalho no sábado, preço no chute, lucro que some, família)
+   - VIRADA (o que o Rafael mudou: de sub para contractor, vender e não só executar)
+   - MÉTODO (custo antes do preço, os custos invisíveis, quanto sobrou, rever um orçamento)
+   - PROVA (empresa real em Tampa, obra mostrada)
+   - FINAL: nos últimos ~60 s de **cada** vídeo, ache os trechos que funcionam como encerramento
+     sozinhos. Numere como V1-F1, V1-F2, V2-F1… Exemplo do VSL de referência: "Já na primeira aula
+     você vai entender onde pode estar deixando dinheiro na mesa" / "Te vejo na primeira aula".
+     Marque como **PREÇO** todo final que cite valor, lote, vagas ou prazo.
    Dê nota de 1 a 5 para cada momento em: força do gancho, se se sustenta sozinho e clareza sem contexto.
 
 ## Passo 2 — Planejar a matriz (antes de renderizar)
@@ -49,8 +55,10 @@ Regras da matriz:
   (6) Bastidor do dono de empresa de obra.
 - Cada variação muda **pelo menos 2** destes: gancho de texto, trecho do corpo, final, CTA.
 - Duração entre **15 e 45 s**. O gancho aparece em **até 1,5 s**, com texto na tela e a fala já começando.
-- **Final** de cada criativo: use F1, F2 ou F3, cortado com 0,2 s de respiro. **Não use F4 (preço)
-  em Trial Reels**: é conteúdo para quem não conhece o Rafael, e o preço do lote vence.
+- **Final** de cada criativo: um dos finais mapeados (pode ser de outro vídeo, se a fala combinar),
+  cortado com 0,2 s de respiro. **Não use finais marcados PREÇO em Trial Reels**: é conteúdo para
+  quem não conhece o Rafael, e o preço do lote vence.
+- Coluna extra no plano: `video_origem` e `final_origem`.
 - **CTA de comentário** (cartela de 2–3 s depois do final, sobre fundo preto com fita zebrada).
   Alterne dois tipos:
   - **Palavra-chave:** "Comenta **CUSTO** que eu te mando a conta dos 7 custos." A palavra
@@ -64,8 +72,11 @@ Regras da matriz:
 ## Passo 3 — Renderizar (ffmpeg)
 Layout padrão **A, "vídeo na placa"**: tela 1080×1920 preta. No topo, o gancho em caixa-alta
 amarela/branca, até 2 linhas, dentro da área segura (sem texto nos 250 px de cima nem nos 420 px de
-baixo, por causa da interface do Instagram). No meio, o trecho do VSL em 16:9 escalado para 1080 px
-de largura, **mantendo a legenda original queimada**: não legende de novo. Embaixo, uma fita
+baixo, por causa da interface do Instagram). No meio, o trecho em 16:9 escalado para 1080 px
+de largura, **mantendo a legenda original queimada** quando ela existir: não legende de novo.
+Se o vídeo **não** tiver legenda, gere a partir da transcrição (ASS), no mesmo estilo do VSL: branca,
+negrito, 2–4 palavras por vez, palavra-chave em amarelo #FFD400. Se o vídeo já vier vertical
+(9:16), use em tela cheia e coloque o gancho no topo, dentro da área segura. Embaixo, uma fita
 zebrada de 12 px e "RAFAEL PORFÍRIO · TAMPA, FL" pequeno.
 Layout alternativo **B, "close"** (máx. 1/3 dos criativos): recorte vertical centrado no rosto, só
 nos trechos em que ele está centralizado e a legenda continua legível.
