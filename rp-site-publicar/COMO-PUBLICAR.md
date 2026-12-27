@@ -1,58 +1,43 @@
-# Como publicar o site novo na Hostinger
+# Como colocar o site novo no ar
 
-Tempo: uns 15 minutos. O WordPress continua instalado, recebendo os pedidos do formulário. O site novo fica numa pasta separada (`rp-novo`), e um bloco de regras liga e desliga ele.
+O site novo agora é um plugin do WordPress: `rp-site-novo.zip`. Não precisa abrir o Gerenciador de Arquivos, extrair zip nem mexer no `.htaccess`. **Ativar põe o site novo no ar. Desativar traz o antigo de volta.**
 
-**Arquivos desta pasta**
-- `rp-novo.zip`: o site pronto, 26 páginas.
-- `bloco-htaccess.txt`: o bloco que liga o site novo.
-
-## Antes
-
-- [ ] Resolvi a questão da **licença** (item 2 da parte 3 do relatório).
-- [ ] Tenho como comprovar "fully certified", "background checks", "workers' compensation" e "fully insured".
-- [ ] Escolhi um horário de pouco movimento.
+Se você tem o `rp-novo.zip` ou o `bloco-htaccess.txt` antigos, apague. Eles têm textos desatualizados.
 
 ## Passo a passo
 
-Os nomes dos menus da Hostinger podem variar um pouco.
+1. No hPanel da Hostinger, gere um **backup** e espere terminar.
+2. Baixe o `rp-site-novo.zip`. **Não extraia.** No Mac, o Safari pode extrair sozinho: nesse caso, baixe pelo Chrome.
+3. Entre em `rprenovationsandservices.com/wp-admin`.
+4. Vá em **Plugins → Adicionar novo → Enviar plugin** (Plugins → Add New → Upload Plugin), escolha o zip e clique em **Instalar agora**.
+5. Clique em **Ativar plugin**. A virada e a limpeza do cache acontecem aqui.
+6. Vá em **Ferramentas → RP Site Novo** (Tools). Deve dizer **"O site novo está no ar."**
+7. Abra o site numa janela anônima. A home deve mostrar "Kitchens, bathrooms and floors across Tampa Bay".
 
-1. **Faça backup.** No hPanel, abra **Backups** e gere um backup de arquivos e banco de dados. Espere terminar.
-2. **Abra o Gerenciador de Arquivos** e entre em `public_html`. É a pasta onde estão `wp-admin` e `wp-content`.
-3. **Envie o `rp-novo.zip`** e extraia ali mesmo. Deve aparecer a pasta `rp-novo` ao lado de `wp-admin`. Se aparecer `rp-novo` dentro de `rp-novo`, mova a de dentro para `public_html`. Até aqui o site não muda.
-4. **Baixe uma cópia do `.htaccess`** que está em `public_html`. Se ele não aparecer, ative a opção de mostrar arquivos ocultos.
-5. **Edite o `.htaccess`.** Cole todo o conteúdo de `bloco-htaccess.txt` **na primeira linha, acima de tudo**. Não apague nada do que já está lá. Salve. **O site novo entra no ar aqui.**
-6. **Limpe os dois caches:**
-   - no WordPress: menu **LiteSpeed Cache**, opção **Purge All**;
-   - no hPanel: limpe o cache do site e o da **CDN**.
+## Se algo não sair como esperado
 
-## Confira logo depois
+| O que aparece | O que fazer |
+|---|---|
+| "ainda o site antigo" na tela do plugin | Clique em **Limpar o cache e conferir de novo**. Se continuar, limpe o cache e a CDN no hPanel |
+| Erro de tamanho ao enviar o zip (ele tem 13 MB) | No hPanel, em Configuração do PHP, aumente `upload_max_filesize` e `post_max_size` para 64M |
+| Qualquer outro problema | **Plugins → RP Site Novo → Desativar**. O site antigo volta. Me mande um print |
 
-Use uma janela anônima, no celular e no laptop.
+## Teste do formulário
 
-- [ ] A home mostra "Kitchens, bathrooms and floors across Tampa Bay".
-- [ ] Services, Projects e uma página de cidade abrem.
-- [ ] O botão de ligar chama (813) 970-3974.
-- [ ] **Envie um pedido de teste em Contact, com uma foto.** Deve aparecer "Thank you — your request was sent", e o pedido deve chegar onde você já recebe.
-- [ ] `rprenovationsandservices.com/wp-admin` abre normalmente.
+Só depois que a home nova estiver no ar:
 
-**Se o pedido de teste não chegar, volte ao site antigo** e me avise.
-
-## Como voltar ao site antigo
-
-1. No `.htaccess`, apague do `# BEGIN RP NOVO SITE` até o `# END RP NOVO SITE` e salve.
-2. Limpe os dois caches de novo.
-
-Nada do site antigo é apagado nem substituído, então ele volta como estava. Se aparecer erro 500, faça a mesma coisa ou envie de volta a cópia do `.htaccess` do passo 4.
+1. Abra **Contact** no celular, preencha e anexe uma foto.
+2. Deve aparecer "Thank you — your request was sent".
+3. Confira se o pedido chegou com a foto onde você já recebe.
 
 ## Bom saber
 
-- **Editar no Elementor não muda mais o que o público vê** nas páginas do site novo. As mudanças passam a ser feitas aqui no repositório.
-- **Não apague a página Contact nem o formulário no WordPress, e não desative o Elementor Pro.** É esse formulário que recebe os pedidos.
-- O `llms.txt` do site passa a mostrar 124 avaliações.
-- Endereços antigos que davam erro, como `/kitchen-remodeling/`, agora levam à página certa.
-- Depois de publicar, no Google Search Console, envie `https://rprenovationsandservices.com/sitemap.xml`.
+- **Não apague a página Contact do WordPress e não desative o Elementor Pro.** São eles que recebem o formulário.
+- Editar essas páginas no Elementor não muda mais o que o público vê.
+- Para atualizar o site novo, envie o zip mais recente do mesmo jeito e escolha **substituir o atual**.
+- Depois, no Google Search Console, envie `https://rprenovationsandservices.com/sitemap.xml`.
 
-## O que foi testado e o que não foi
+## O que foi testado
 
-- **Testado num servidor local** com as regras padrão do WordPress: as 26 páginas em 3 larguras, os redirecionamentos, o acesso ao painel, o formulário com resposta simulada e a volta ao site antigo.
-- **Não testado:** o seu servidor na Hostinger e um pedido real pelo formulário. Por isso o backup e o pedido de teste são obrigatórios.
+Num WordPress 6.8.3 local com o LiteSpeed Cache ativo: envio e ativação pelo painel, 26 páginas em 3 larguras, formulário com foto (recebimento simulado), volta ao site antigo, e o caso em que o servidor não deixa alterar o `.htaccess`.
+Não foi testado na sua Hostinger, nem com o Elementor Pro de verdade recebendo o pedido.

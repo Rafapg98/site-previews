@@ -1,53 +1,27 @@
 #!/usr/bin/env python3
-"""Builds the package the owner uploads: rp-site-publicar/rp-novo.zip + bloco-htaccess.txt
+"""Builds the WordPress plugin that puts the new site live: rp-site-publicar/rp-site-novo.zip
 Run from the repo root: python3 rp-site-fonte/empacotar.py"""
 import os, re, shutil, subprocess, sys, tempfile, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, 'rp-site-publicar'); os.makedirs(OUT, exist_ok=True)
-tmp = tempfile.mkdtemp(); site = os.path.join(tmp, 'rp-novo')
+NAME = 'rp-site-novo'; ASSETS = f'/wp-content/plugins/{NAME}/site/assets/'
+BANNED = re.compile(r"workers.{0,8}comp|background check|fully certified|fully insured|licensed", re.I)  # wording retired by the owner
+tmp = tempfile.mkdtemp(); plug = os.path.join(tmp, NAME); site = os.path.join(plug, 'site')
 subprocess.run([sys.executable, os.path.join(HERE, 'build.py'), '--prod', site], check=True)
-shutil.rmtree(os.path.join(site, 'portfolio'), ignore_errors=True)   # handled by a real 301 below
-shutil.copy(os.path.join(HERE, 'llms.txt'), site)
-open(os.path.join(site, 'assets', '.htaccess'), 'w').write('''<IfModule mod_headers.c>
-<FilesMatch "\\.(webp|woff2|png|jpg)$">
-Header set Cache-Control "public, max-age=2592000"
-</FilesMatch>
-</IfModule>
-''')
-slugs = sorted(d for d in os.listdir(site) if os.path.isfile(os.path.join(site, d, 'index.html')))
-block = f'''# BEGIN RP NOVO SITE
-# Para voltar ao site antigo: apague deste BEGIN ate o END e limpe o cache.
-<IfModule mod_rewrite.c>
-RewriteEngine On
-RewriteBase /
-# www -> sem www (so paginas, nunca o painel)
-RewriteCond %{{HTTP_HOST}} ^www\\.(.+)$ [NC]
-RewriteCond %{{REQUEST_URI}} !^/wp- [NC]
-RewriteCond %{{REQUEST_METHOD}} =GET
-RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
-# home (as telas de edicao do WordPress continuam no WordPress)
-RewriteCond %{{QUERY_STRING}} !(^|&)(p|page_id|post_type|preview|preview_id|elementor-preview|elementor_library|rest_route|customize_changeset_uuid|wc-ajax|s)= [NC]
-RewriteRule ^$ /rp-novo/index.html [L]
-# paginas
-RewriteCond %{{QUERY_STRING}} !(^|&)(preview|preview_id|elementor-preview)= [NC]
-RewriteRule ^({'|'.join(slugs)})/$ /rp-novo/$1/index.html [L]
-RewriteRule ^({'|'.join(slugs)})$ /$1/ [R=301,L]
-RewriteRule ^assets/(.+)$ /rp-novo/assets/$1 [L]
-RewriteRule ^(sitemap\\.xml|llms\\.txt)$ /rp-novo/$1 [L]
-# enderecos antigos
-RewriteRule ^portfolio/?$ /projects/ [R=301,L]
-RewriteRule ^kitchen-remodeling/?$ /kitchen-renovations/ [R=301,L]
-RewriteRule ^bathroom-remodeling/?$ /bathroom-renovations/ [R=301,L]
-RewriteRule ^flooring/?$ /services/ [R=301,L]
-RewriteRule ^outdoor-pavers/?$ /outdoor-renovation/ [R=301,L]
-RewriteRule ^guides-costs/?$ /blog/ [R=301,L]
-</IfModule>
-# END RP NOVO SITE
-'''
-open(os.path.join(OUT, 'bloco-htaccess.txt'), 'w').write(block)
-z = os.path.join(OUT, 'rp-novo.zip')
+shutil.rmtree(os.path.join(site, 'portfolio'), ignore_errors=True)   # real 301 in the plugin
+shutil.copy(os.path.join(HERE, 'llms.txt'), site); shutil.copy(os.path.join(HERE, 'plugin', NAME + '.php'), plug)
+n = 0
+for d, _, fs in os.walk(site):
+    for f in fs:
+        if not f.endswith(('.html', '.txt', '.xml', '.js')): continue
+        p = os.path.join(d, f); s = open(p, encoding='utf-8').read()
+        if BANNED.search(s): sys.exit(f'{p}: {BANNED.search(s)[0]!r} is not allowed')
+        if f.endswith('.html'):
+            s = s.replace('/assets/', ASSETS).replace('<meta name="robots"', '<meta name="rp-site" content="novo"><meta name="robots"', 1); n += 1
+            open(p, 'w', encoding='utf-8').write(s)
+z = os.path.join(OUT, NAME + '.zip')
 if os.path.exists(z): os.remove(z)
 with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as f:
-    for d, _, fs in os.walk(site):
-        for n in sorted(fs): p = os.path.join(d, n); f.write(p, os.path.relpath(p, tmp))
-shutil.rmtree(tmp); print(len(slugs) + 1, 'pages,', os.path.getsize(z) // 1024, 'KB')
+    for d, _, fs in os.walk(plug):
+        for x in sorted(fs): p = os.path.join(d, x); f.write(p, os.path.relpath(p, tmp))
+shutil.rmtree(tmp); print(n, 'html files,', os.path.getsize(z) // 1024, 'KB')

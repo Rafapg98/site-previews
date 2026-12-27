@@ -82,6 +82,16 @@ As notas são minha avaliação, com a mesma régua usada para olhar os top 5:
 | Blog com título próprio, no lugar de "Archives", e guia de custo em destaque | Parecia página inacabada | Lamont |
 | Mapa de About trocado por lista de cidades com link | Mais leve e mais útil | Lamont |
 
+### Textos de seguro
+
+| Antes | Agora |
+|---|---|
+| Rodapé de todas as páginas: "selected through background checks and fully certified and insured (including workers' compensation)" | "...highly trained professionals, and we carry general liability insurance." |
+| "Fully insured" na home, serviços, cidades, Investors, Partners, guia de custo e descrições para o Google | "General liability insurance" |
+| Pergunta "Are you insured?": "Yes... fully insured" | "RP Renovations and Services LLC carries active general liability insurance" |
+
+Motivo: usar só textos com comprovante em mãos. O empacotador agora se recusa a gerar o pacote se uma dessas frases voltar.
+
 ### Formulário
 
 - Usa os **mesmos campos e o mesmo destino** do atual, então o pedido chega onde já chega hoje.
@@ -122,7 +132,7 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 
 1. **124 ou 125 avaliações? Decidido: 124.** A prévia já usa 124 em todas as páginas. O site atual mostra 125, inclusive no arquivo `llms.txt`. A versão de publicação já troca os dois.
 2. **Número de licença.** Seu site não mostra nenhum. CMK, Craftline e Lamont mostram. A Flórida tem regras sobre licença em propaganda de contractor: confirme com um profissional o que vale para os seus serviços.
-3. **Afirmações que precisam de comprovante.** "Fully certified", "background checks", "workers' compensation", "fully insured" e "100% Satisfaction Guarantee" já estavam no site e ficaram iguais. Confirme que você tem como provar cada uma.
+3. **Textos de seguro: decidido.** Ajustados com a sua orientação (veja a parte 2). "100% Satisfaction Guarantee" ficou como estava.
 
 ### Oferta e promessa
 
@@ -150,6 +160,6 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 
 ## Como publicar
 
-A versão de publicação está em `rp-site-publicar/`, com o passo a passo em `COMO-PUBLICAR.md`. Ela foi testada num servidor local, ainda não na sua Hostinger. Resolva antes os itens 2 e 3 acima.
+O pacote está em `rp-site-publicar/rp-site-novo.zip`: um plugin do WordPress que coloca o site novo no ar ao ser ativado e traz o antigo de volta ao ser desativado. O passo a passo está em `COMO-PUBLICAR.md`. Foi testado num WordPress local, ainda não na sua Hostinger. Resolva antes o item 2 acima.
 
 A prévia está escondida do Google. **Mas o formulário dela envia para o seu sistema de verdade**, então um teste ali deve chegar como pedido real.
