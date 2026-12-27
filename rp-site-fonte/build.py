@@ -18,6 +18,7 @@ HOURS = 'Monday–Saturday 8:00 AM – 8:00 PM, Sunday closed'
 SITE = 'https://rprenovationsandservices.com'
 GOOGLE = 'https://www.google.com/maps/search/?api=1&amp;query=Google&amp;query_place_id=ChIJBZSkZ5tgMQURjhrOVKOfCus'
 IG, FB = 'https://www.instagram.com/rpflooringservices/', 'https://www.facebook.com/Rpflooringservices/'
+GVERIFY = 'A-HUJOGfJpi7QOUlCjyj7vrBOd-X-m7dvQIbrmrS278'  # Search Console tag already on the live site (production build only)
 GTAG = 'GT-55JWLDJH'               # tag already used by the live site (production build only)
 # ---------------------------------------------------------------------------------------------
 IMGS = json.load(open(os.path.join(HERE, 'images.json')))
@@ -268,7 +269,7 @@ def shell(p):
     est = L('contact') if '#estimate' not in p.body and 'id="estimate"' not in p.body else '#estimate'
     nav = f'''<nav class="nav" id="nav" aria-label="Main"><a class="only-m" href="{L()}"{cur('')}>Home</a><details><summary>Services</summary>{drop([(L('services'),'<b>All services</b>')]+[(svc_link(s),s[1]) for s in SERVICES])}</details><a href="{L('projects')}"{cur('projects')}>Our Projects</a><details><summary>Areas</summary>{drop([(L(s),n) for s,n in CITIES])}</details><a href="{L('investors')}"{cur('investors')}>Investors</a><a href="{L('materials')}"{cur('materials')}>Materials</a><a href="{L('about-us')}"{cur('about-us')}>About Us</a><a href="{L('blog')}"{cur('blog')}>Blog</a><a href="{L('contact')}"{cur('contact')}>Contact</a></nav>'''
     robots = 'index,follow,max-image-preview:large' if PROD and p.path != '404' else 'noindex,nofollow'
-    tag = f'<script async src="https://www.googletagmanager.com/gtag/js?id={GTAG}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{GTAG}")</script>' if PROD else ''
+    tag = f'<meta name="google-site-verification" content="{GVERIFY}"><script async src="https://www.googletagmanager.com/gtag/js?id={GTAG}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{GTAG}")</script>' if PROD else ''
     return f'''<!DOCTYPE html>
 <html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(p.title)}</title><meta name="description" content="{E(p.desc)}"><meta name="robots" content="{robots}"><link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:title" content="{E(p.title)}"><meta property="og:description" content="{E(p.desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{SITE}/assets/img/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#101312">
