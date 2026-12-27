@@ -120,7 +120,7 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 
 ### Para resolver antes de publicar
 
-1. **124 ou 125 avaliações?** Seu site atual diz 125 e você me passou 124. Usei 124 em tudo. Trocar é um número só, no arquivo `rp-site-fonte/build.py`.
+1. **124 ou 125 avaliações? Decidido: 124.** A prévia já usa 124 em todas as páginas. O site atual mostra 125, inclusive no arquivo `llms.txt`, que a prévia não substitui. Ao publicar, ajuste esse arquivo também.
 2. **Número de licença.** Seu site não mostra nenhum. CMK, Craftline e Lamont mostram. A Flórida tem regras sobre licença em propaganda de contractor: confirme com um profissional o que vale para os seus serviços.
 3. **Afirmações que precisam de comprovante.** "Fully certified", "background checks", "workers' compensation", "fully insured" e "100% Satisfaction Guarantee" já estavam no site e ficaram iguais. Confirme que você tem como provar cada uma.
 
@@ -151,7 +151,7 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 ## Como publicar, quando você aprovar
 
 1. Olhe a prévia no celular e no laptop.
-2. Decida os itens 1 a 3 acima.
+2. Resolva os itens 2 e 3 acima.
 3. Me avise. Eu gero a versão de publicação, com endereços limpos e liberada para o Google.
 4. O caminho provável é subir os arquivos na Hostinger ao lado do WordPress, que continua recebendo o formulário. **Ainda não testei isso no seu servidor**, então faça backup antes.
 5. Depois de publicar, envie um pedido de teste e confirme que chegou.
