@@ -120,7 +120,7 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 
 ### Para resolver antes de publicar
 
-1. **124 ou 125 avaliações? Decidido: 124.** A prévia já usa 124 em todas as páginas. O site atual mostra 125, inclusive no arquivo `llms.txt`, que a prévia não substitui. Ao publicar, ajuste esse arquivo também.
+1. **124 ou 125 avaliações? Decidido: 124.** A prévia já usa 124 em todas as páginas. O site atual mostra 125, inclusive no arquivo `llms.txt`. A versão de publicação já troca os dois.
 2. **Número de licença.** Seu site não mostra nenhum. CMK, Craftline e Lamont mostram. A Flórida tem regras sobre licença em propaganda de contractor: confirme com um profissional o que vale para os seus serviços.
 3. **Afirmações que precisam de comprovante.** "Fully certified", "background checks", "workers' compensation", "fully insured" e "100% Satisfaction Guarantee" já estavam no site e ficaram iguais. Confirme que você tem como provar cada uma.
 
@@ -142,18 +142,14 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 14. **Botão de mensagem de texto.** Perfect Choice tem. Só vale se o (813) 970-3974 recebe SMS.
 15. **Crédito "Original website by Gapper"** no rodapé: o site atual diz "Website Designed And Developed By Gapper". Mantive o crédito com esse texto ajustado, porque a prévia não foi feita por eles. Tirar depende do seu acordo com eles.
 
-### Só dá para corrigir no site oficial
+### Só aparece no site oficial
 
-16. **5 páginas de categoria com erro 404** estão na lista que seu site entrega ao Google (endereços com `/./`). O ajuste é no WordPress.
+16. **5 páginas de categoria com erro 404** estão na lista que seu site entrega ao Google (endereços com `/./`). A versão de publicação leva esses endereços às páginas certas. A lista em si se corrige no WordPress.
 
 ---
 
-## Como publicar, quando você aprovar
+## Como publicar
 
-1. Olhe a prévia no celular e no laptop.
-2. Resolva os itens 2 e 3 acima.
-3. Me avise. Eu gero a versão de publicação, com endereços limpos e liberada para o Google.
-4. O caminho provável é subir os arquivos na Hostinger ao lado do WordPress, que continua recebendo o formulário. **Ainda não testei isso no seu servidor**, então faça backup antes.
-5. Depois de publicar, envie um pedido de teste e confirme que chegou.
+A versão de publicação está em `rp-site-publicar/`, com o passo a passo em `COMO-PUBLICAR.md`. Ela foi testada num servidor local, ainda não na sua Hostinger. Resolva antes os itens 2 e 3 acima.
 
 A prévia está escondida do Google. **Mas o formulário dela envia para o seu sistema de verdade**, então um teste ali deve chegar como pedido real.

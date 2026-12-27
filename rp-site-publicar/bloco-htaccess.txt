@@ -1,0 +1,28 @@
+# BEGIN RP NOVO SITE
+# Para voltar ao site antigo: apague deste BEGIN ate o END e limpe o cache.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+# www -> sem www (so paginas, nunca o painel)
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteCond %{REQUEST_URI} !^/wp- [NC]
+RewriteCond %{REQUEST_METHOD} =GET
+RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+# home (as telas de edicao do WordPress continuam no WordPress)
+RewriteCond %{QUERY_STRING} !(^|&)(p|page_id|post_type|preview|preview_id|elementor-preview|elementor_library|rest_route|customize_changeset_uuid|wc-ajax|s)= [NC]
+RewriteRule ^$ /rp-novo/index.html [L]
+# paginas
+RewriteCond %{QUERY_STRING} !(^|&)(preview|preview_id|elementor-preview)= [NC]
+RewriteRule ^(about-us|bathroom-renovations|blog|brandon|clearwater|contact|hardwood-installation|how-much-does-a-kitchen-remodel-cost-in-tampa-fl|investors|kitchen-renovations|laminate-installation|largo|luxury-vinyl-plank-installation|materials|outdoor-renovation|painting|partners|paver-installation|projects|riverview|sarasota|services|st-petersburg|tampa|tile-installation)/$ /rp-novo/$1/index.html [L]
+RewriteRule ^(about-us|bathroom-renovations|blog|brandon|clearwater|contact|hardwood-installation|how-much-does-a-kitchen-remodel-cost-in-tampa-fl|investors|kitchen-renovations|laminate-installation|largo|luxury-vinyl-plank-installation|materials|outdoor-renovation|painting|partners|paver-installation|projects|riverview|sarasota|services|st-petersburg|tampa|tile-installation)$ /$1/ [R=301,L]
+RewriteRule ^assets/(.+)$ /rp-novo/assets/$1 [L]
+RewriteRule ^(sitemap\.xml|llms\.txt)$ /rp-novo/$1 [L]
+# enderecos antigos
+RewriteRule ^portfolio/?$ /projects/ [R=301,L]
+RewriteRule ^kitchen-remodeling/?$ /kitchen-renovations/ [R=301,L]
+RewriteRule ^bathroom-remodeling/?$ /bathroom-renovations/ [R=301,L]
+RewriteRule ^flooring/?$ /services/ [R=301,L]
+RewriteRule ^outdoor-pavers/?$ /outdoor-renovation/ [R=301,L]
+RewriteRule ^guides-costs/?$ /blog/ [R=301,L]
+</IfModule>
+# END RP NOVO SITE
