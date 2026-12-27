@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the WordPress plugin that puts the new site live: rp-site-publicar/rp-site-novo.zip
+"""Builds the WordPress plugin that puts the new site live: rp-site-publicar/rp-site-novo-VERSION.zip
 Run from the repo root: python3 rp-site-fonte/empacotar.py"""
 import os, re, shutil, subprocess, sys, tempfile, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -19,7 +19,8 @@ for d, _, fs in os.walk(site):
         if f.endswith('.html'):
             s = s.replace('/assets/', ASSETS).replace('<meta name="robots"', '<meta name="rp-site" content="novo"><meta name="robots"', 1); n += 1
             open(p, 'w', encoding='utf-8').write(s)
-z = os.path.join(OUT, NAME + '.zip')
+VER = re.search(r'\* Version: (\S+)', open(os.path.join(plug, NAME + '.php')).read())[1]
+z = os.path.join(OUT, f'{NAME}-{VER}.zip')   # version in the name: old and new zips must not look alike
 if os.path.exists(z): os.remove(z)
 with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as f:
     for d, _, fs in os.walk(plug):

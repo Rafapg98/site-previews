@@ -166,6 +166,6 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 
 ## Como publicar
 
-O pacote está em `rp-site-publicar/rp-site-novo.zip`: um plugin do WordPress que coloca o site novo no ar ao ser ativado e traz o antigo de volta ao ser desativado. O passo a passo está em `COMO-PUBLICAR.md`. Já está ativo no site oficial.
+O pacote está em `rp-site-publicar/rp-site-novo-1.1.0.zip`: um plugin do WordPress que coloca o site novo no ar ao ser ativado e traz o antigo de volta ao ser desativado. O passo a passo está em `COMO-PUBLICAR.md`. Já está ativo no site oficial.
 
 A prévia está escondida do Google. **Mas o formulário dela envia para o seu sistema de verdade**, então um teste ali deve chegar como pedido real.

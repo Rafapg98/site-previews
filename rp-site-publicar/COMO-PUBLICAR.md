@@ -1,20 +1,20 @@
 # Como colocar o site novo no ar
 
-O site novo agora é um plugin do WordPress: `rp-site-novo.zip`. Não precisa abrir o Gerenciador de Arquivos, extrair zip nem mexer no `.htaccess`. **Ativar põe o site novo no ar. Desativar traz o antigo de volta.**
+O site novo agora é um plugin do WordPress: `rp-site-novo-1.1.0.zip`. Não precisa abrir o Gerenciador de Arquivos, extrair zip nem mexer no `.htaccess`. **Ativar põe o site novo no ar. Desativar traz o antigo de volta.**
 
 Se você tem o `rp-novo.zip` ou o `bloco-htaccess.txt` antigos, apague. Eles têm textos desatualizados.
 
 ## Já está com o plugin ativo? Atualize assim
 
 1. Entre pelo hPanel: **Sites → rprenovationsandservices.com → Admin WordPress**.
-2. **Plugins → Adicionar novo → Enviar plugin**, escolha o `rp-site-novo.zip` novo e clique em **Instalar agora**.
+2. **Plugins → Adicionar novo → Enviar plugin**, escolha o `rp-site-novo-1.1.0.zip` novo e clique em **Instalar agora**.
 3. O WordPress avisa que o plugin já existe. Clique em **Substituir o atual pelo enviado** (Replace current with uploaded).
 4. Abra **Ferramentas → RP Site Novo**. Deve aparecer "Versão 1.1.0" e "O site novo está no ar". A tela pode levar até um minuto para abrir na primeira vez.
 
 ## Primeira instalação
 
 1. No hPanel da Hostinger, gere um **backup** e espere terminar.
-2. Baixe o `rp-site-novo.zip`. **Não extraia.** No Mac, o Safari pode extrair sozinho: nesse caso, baixe pelo Chrome.
+2. Baixe o `rp-site-novo-1.1.0.zip`. **Não extraia.** No Mac, o Safari pode extrair sozinho: nesse caso, baixe pelo Chrome.
 3. Entre em `rprenovationsandservices.com/wp-admin`.
 4. Vá em **Plugins → Adicionar novo → Enviar plugin** (Plugins → Add New → Upload Plugin), escolha o zip e clique em **Instalar agora**.
 5. Clique em **Ativar plugin**. A virada e a limpeza do cache acontecem aqui.
