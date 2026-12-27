@@ -47,4 +47,4 @@ Só depois que a home nova estiver no ar:
 ## O que foi testado
 
 Num WordPress 6.8.3 local com o LiteSpeed Cache ativo: envio e ativação pelo painel, 26 páginas em 3 larguras, formulário com foto (recebimento simulado), volta ao site antigo, e o caso em que o servidor não deixa alterar o `.htaccess`.
-Não foi testado na sua Hostinger, nem com o Elementor Pro de verdade recebendo o pedido.
+Confirmado também no site oficial em 27/12/2026: páginas, logo dourado e formulário com foto.

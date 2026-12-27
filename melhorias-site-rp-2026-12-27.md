@@ -128,7 +128,7 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 - 27 páginas em 1440, 768 e 390 px, 81 telas no total: nenhum corte, link morto ou imagem quebrada.
 - Menu, formulário, galeria, antes/depois, vídeos e links: 21 de 21 testes passaram.
 - Preços da prévia comparados com os do site atual: idênticos.
-- **Não testei um envio real do formulário**, para não mandar pedido falso para você. Conferi que os dados saem iguais aos do formulário atual.
+- **Formulário confirmado no site oficial:** o pedido de teste do Rafael, enviado em 27/12/2026 na versão 1.1.0, chegou com a foto.
 
 ---
 
