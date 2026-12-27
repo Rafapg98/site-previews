@@ -17,7 +17,7 @@ As notas são minha avaliação, com a mesma régua usada para olhar os top 5:
 | Visual | 6 | 8 | 3 | 8 |
 | **Média** | **5,4** | **8,6** | **4,4** | **8,6** |
 
-**Onde ver:** abra `rp-site/index.html`. Comparação lado a lado em `rp-site-antes-depois/`. **Nada foi publicado no site oficial.**
+**Onde ver:** abra `rp-site/index.html`. Comparação lado a lado em `rp-site-antes-depois/`. **Site novo no ar em rprenovationsandservices.com desde 27/12/2026**, pelo plugin RP Site Novo. As 26 páginas foram conferidas no domínio oficial em 3 larguras, sem erro.
 
 ---
 
@@ -160,6 +160,6 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 
 ## Como publicar
 
-O pacote está em `rp-site-publicar/rp-site-novo.zip`: um plugin do WordPress que coloca o site novo no ar ao ser ativado e traz o antigo de volta ao ser desativado. O passo a passo está em `COMO-PUBLICAR.md`. Foi testado num WordPress local, ainda não na sua Hostinger. Resolva antes o item 2 acima.
+O pacote está em `rp-site-publicar/rp-site-novo.zip`: um plugin do WordPress que coloca o site novo no ar ao ser ativado e traz o antigo de volta ao ser desativado. O passo a passo está em `COMO-PUBLICAR.md`. Já está ativo no site oficial. O item 2 acima continua em aberto.
 
 A prévia está escondida do Google. **Mas o formulário dela envia para o seu sistema de verdade**, então um teste ali deve chegar como pedido real.
