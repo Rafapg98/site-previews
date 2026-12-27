@@ -82,6 +82,12 @@ As notas são minha avaliação, com a mesma régua usada para olhar os top 5:
 | Blog com título próprio, no lugar de "Archives", e guia de custo em destaque | Parecia página inacabada | Lamont |
 | Mapa de About trocado por lista de cidades com link | Mais leve e mais útil | Lamont |
 
+### Logo dourado
+
+- Mesmo desenho, recolorido em duas versões: ouro profundo no cabeçalho branco e ouro claro no rodapé preto. Um dourado claro único sumiria no fundo branco.
+- Trocado em todas as páginas, no ícone da aba do navegador e no logo informado ao Google.
+- Contraste das letras: 5,2 no fundo branco e 9,7 no preto (o mínimo recomendado é 4,5).
+
 ### Textos de seguro
 
 | Antes | Agora |
@@ -131,7 +137,7 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 ### Para resolver antes de publicar
 
 1. **124 ou 125 avaliações? Decidido: 124.** A prévia já usa 124 em todas as páginas. O site atual mostra 125, inclusive no arquivo `llms.txt`. A versão de publicação já troca os dois.
-2. **Número de licença.** Seu site não mostra nenhum. CMK, Craftline e Lamont mostram. A Flórida tem regras sobre licença em propaganda de contractor: confirme com um profissional o que vale para os seus serviços.
+2. **Número de licença: decidido.** O site fica como está.
 3. **Textos de seguro: decidido.** Ajustados com a sua orientação (veja a parte 2). "100% Satisfaction Guarantee" ficou como estava.
 
 ### Oferta e promessa
@@ -160,6 +166,6 @@ O "depois" foi medido no meu computador de teste, sem a demora de um servidor re
 
 ## Como publicar
 
-O pacote está em `rp-site-publicar/rp-site-novo.zip`: um plugin do WordPress que coloca o site novo no ar ao ser ativado e traz o antigo de volta ao ser desativado. O passo a passo está em `COMO-PUBLICAR.md`. Já está ativo no site oficial. O item 2 acima continua em aberto.
+O pacote está em `rp-site-publicar/rp-site-novo.zip`: um plugin do WordPress que coloca o site novo no ar ao ser ativado e traz o antigo de volta ao ser desativado. O passo a passo está em `COMO-PUBLICAR.md`. Já está ativo no site oficial.
 
 A prévia está escondida do Google. **Mas o formulário dela envia para o seu sistema de verdade**, então um teste ali deve chegar como pedido real.

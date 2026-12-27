@@ -2,12 +2,13 @@
 /**
  * Plugin Name: RP Site Novo
  * Description: Coloca no ar o site novo da RP Renovations. Ativar = site novo. Desativar = volta o site antigo. O formulário continua sendo recebido pelo Elementor.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Requires PHP: 7.4
  * Author: RP Renovations and Services LLC
  */
 if (!defined('ABSPATH')) { exit; }
 
+const RP_NOVO_VER   = '1.1.0';
 const RP_NOVO_MARK  = '<meta name="rp-site" content="novo">';
 const RP_NOVO_BLOCK = '/^# BEGIN RP NOVO SITE.*?^# END RP NOVO SITE[^\n]*\n?/ms';
 const RP_NOVO_MOVED = ['portfolio' => 'projects', 'kitchen-remodeling' => 'kitchen-renovations', 'bathroom-remodeling' => 'bathroom-renovations', 'flooring' => 'services', 'outdoor-pavers' => 'outdoor-renovation', 'guides-costs' => 'blog'];
@@ -58,14 +59,28 @@ function rp_novo_purge() {
 }
 /* Write the rules, prove they work on this server, and take them out again if they do not. */
 function rp_novo_on() {
-    if (rp_novo_write(rp_novo_rules())) {
-        if (rp_novo_look('/') !== 'rapido' || rp_novo_look('/contact/') !== 'rapido') { rp_novo_write(''); }
+    update_option('rp_novo_ver', RP_NOVO_VER, false);   // first, so a failure here is not repeated on every admin page
+    $why = '';
+    if (!rp_novo_write(rp_novo_rules())) { $why = 'o servidor não deixou alterar o .htaccess'; }
+    else {
+        for ($i = 0; $i < 4; $i++) {                    // some hosts take a few seconds to read a new .htaccess
+            if ($i) { sleep(2); }
+            $home = rp_novo_look('/');
+            if ($home === 'rapido' || $home === 'erro') { break; }
+        }
+        $in = $home === 'rapido' ? rp_novo_look('/contact/') : '-';
+        if ($in !== 'rapido') { rp_novo_write(''); $why = "as regras não funcionaram neste servidor (home: $home, contact: $in)"; }
     }
+    update_option('rp_novo_why', $why, false);
     set_transient('rp_novo_after', 1, 600);
     rp_novo_purge();
 }
 register_activation_hook(__FILE__, 'rp_novo_on');
-register_deactivation_hook(__FILE__, function () { rp_novo_write(''); delete_transient('rp_novo_after'); rp_novo_purge(); });
+register_deactivation_hook(__FILE__, function () { rp_novo_write(''); delete_transient('rp_novo_after'); delete_option('rp_novo_ver'); delete_option('rp_novo_why'); rp_novo_purge(); });
+/* Sending a newer zip over this one does not run the activation step, so run it on the next admin page. */
+add_action('admin_init', function () {
+    if (!wp_doing_ajax() && current_user_can('activate_plugins') && get_option('rp_novo_ver') !== RP_NOVO_VER) { rp_novo_on(); }
+});
 
 /* ---------- way 2: PHP (used only when the server rules are not in place) ---------- */
 function rp_novo_send($file, $code = 200, $type = 'text/html; charset=UTF-8') {
@@ -129,7 +144,7 @@ function rp_novo_page() {
         $ok = $ok && in_array($s, ['rapido', 'plugin'], true);
         $rows .= '<tr><td>' . esc_html($n) . '</td><td>' . ['rapido' => '✅ site novo', 'plugin' => '✅ site novo (servido pelo plugin)', 'antigo' => '❌ ainda o site antigo: limpe o cache', 'erro' => '⚠️ o servidor não deixou conferir daqui: abra numa janela anônima'][$s] . '</td></tr>';
     }
-    echo '<div class="wrap"><h1>RP Site Novo</h1><p style="font-size:16px"><strong>' . ($ok ? 'O site novo está no ar.' : 'Ainda não confirmado em todas as páginas.') . '</strong></p><table class="widefat striped" style="max-width:640px"><tbody>' . $rows . '</tbody></table><form method="post" style="margin-top:16px">';
+    echo '<div class="wrap"><h1>RP Site Novo</h1><p style="font-size:16px"><strong>' . ($ok ? 'O site novo está no ar.' : 'Ainda não confirmado em todas as páginas.') . '</strong></p><table class="widefat striped" style="max-width:640px"><tbody>' . $rows . '</tbody></table><p>Versão ' . esc_html(RP_NOVO_VER) . '. ' . (get_option('rp_novo_why') ? 'Modo reserva: ' . esc_html(get_option('rp_novo_why')) . '. O site funciona normalmente, só responde um pouco mais devagar.' : 'Modo rápido.') . '</p><form method="post" style="margin-top:16px">';
     wp_nonce_field('rp_novo_again');
     echo '<button class="button button-primary" name="rp_again" value="1">Limpar o cache e conferir de novo</button></form><p>Para voltar ao site antigo: Plugins → RP Site Novo → Desativar.</p></div>';
 }

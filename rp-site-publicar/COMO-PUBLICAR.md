@@ -4,7 +4,14 @@ O site novo agora é um plugin do WordPress: `rp-site-novo.zip`. Não precisa ab
 
 Se você tem o `rp-novo.zip` ou o `bloco-htaccess.txt` antigos, apague. Eles têm textos desatualizados.
 
-## Passo a passo
+## Já está com o plugin ativo? Atualize assim
+
+1. Entre pelo hPanel: **Sites → rprenovationsandservices.com → Admin WordPress**.
+2. **Plugins → Adicionar novo → Enviar plugin**, escolha o `rp-site-novo.zip` novo e clique em **Instalar agora**.
+3. O WordPress avisa que o plugin já existe. Clique em **Substituir o atual pelo enviado** (Replace current with uploaded).
+4. Abra **Ferramentas → RP Site Novo**. Deve aparecer "Versão 1.1.0" e "O site novo está no ar". A tela pode levar até um minuto para abrir na primeira vez.
+
+## Primeira instalação
 
 1. No hPanel da Hostinger, gere um **backup** e espere terminar.
 2. Baixe o `rp-site-novo.zip`. **Não extraia.** No Mac, o Safari pode extrair sozinho: nesse caso, baixe pelo Chrome.
